@@ -1,0 +1,128 @@
+{
+  "postTypeSlug": "blog",
+  "routePrefix": "/blog",
+  "includeParentSlug": true,
+  "generatedAt": "2026-12-10T16:25:14.460Z",
+  "posts": [
+    {
+      "id": "95677365-a859-4a3e-bad4-2c2618fb3513",
+      "title": "How to Choose Car Detailing Services?",
+      "slug": "how-to-choose-car-detailing-services",
+      "url": "/blog/how-to-choose-car-detailing-services",
+      "categorySlug": "car-detailing",
+      "categoryName": "Car Detailing",
+      "tags": [],
+      "excerpt": "Choosing a car detailer comes down to verifying credentials, comparing mobile versus shop service, and asking the right quality questions.",
+      "featuredImageUrl": "/assets/cpt/blog-how-to-choose-car-detailing-services.webp",
+      "updatedAt": "2026-12-10T01:01:25.279Z"
+    },
+    {
+      "id": "34d4df4d-92f3-4b3d-89c8-4f584c011a76",
+      "title": "Car Detailing Cost Breakdown",
+      "slug": "car-detailing-cost-breakdown",
+      "url": "/blog/car-detailing-cost-breakdown",
+      "categorySlug": "car-detailing",
+      "categoryName": "Car Detailing",
+      "tags": [],
+      "excerpt": "A clear car detailing cost breakdown shows what you pay for, from labor hours to product quality, so you can judge every quote with confidence.",
+      "featuredImageUrl": "/assets/cpt/blog-car-detailing-cost-breakdown.webp",
+      "updatedAt": "2026-12-10T01:01:25.279Z"
+    },
+    {
+      "id": "6a3fa43a-1427-43a2-867e-2d5c015cf9a4",
+      "title": "Car Detailing vs Ceramic Coating",
+      "slug": "car-detailing-vs-ceramic-coating",
+      "url": "/blog/car-detailing-vs-ceramic-coating",
+      "categorySlug": "car-detailing",
+      "categoryName": "Car Detailing",
+      "tags": [],
+      "excerpt": "Car Detailing vs Ceramic Coating examines the essential standards, practical workflows, and decision criteria behind car detailing vs ceramic coating across.",
+      "featuredImageUrl": "/assets/cpt/blog-car-detailing-vs-ceramic-coating.webp",
+      "updatedAt": "2026-12-10T01:01:25.279Z"
+    },
+    {
+      "id": "50a23f13-dc31-478c-be39-161b0de5c72f",
+      "title": "How to Prepare for Car Detailing?",
+      "slug": "how-to-prepare-for-car-detailing",
+      "url": "/blog/how-to-prepare-for-car-detailing",
+      "categorySlug": "car-detailing",
+      "categoryName": "Car Detailing",
+      "tags": [],
+      "excerpt": "Learning how to prepare for car detailing helps you get cleaner results, protect your vehicle, and make every appointment run smoothly.",
+      "featuredImageUrl": "/assets/cpt/blog-how-to-prepare-for-car-detailing.webp",
+      "updatedAt": "2026-12-10T01:01:25.279Z"
+    },
+    {
+      "id": "d348291a-e1bf-4034-b91b-a931aaeade0b",
+      "title": "5 Signs You Need Exterior Detailing",
+      "slug": "5-signs-you-need-exterior-detailing",
+      "url": "/blog/5-signs-you-need-exterior-detailing",
+      "categorySlug": "exterior-detailing",
+      "categoryName": "Exterior Detailing",
+      "tags": [],
+      "excerpt": "These five clear warning signs tell Northern New Jersey drivers exactly when their vehicle's exterior needs professional detailing attention.",
+      "featuredImageUrl": "/assets/cpt/blog-5-signs-you-need-exterior-detailing.webp",
+      "updatedAt": "2026-12-10T01:01:25.279Z"
+    },
+    {
+      "id": "444f8be5-05e4-45cb-bc89-59363f9acdf9",
+      "title": "How Long Does Car Detailing Take?",
+      "slug": "how-long-does-car-detailing-take",
+      "url": "/blog/how-long-does-car-detailing-take",
+      "categorySlug": "exterior-detailing",
+      "categoryName": "Exterior Detailing",
+      "tags": [],
+      "excerpt": "Detailing times range from one hour for a basic wash to two days for full paint correction, depending on vehicle size, condition, and services chosen.",
+      "featuredImageUrl": "/assets/cpt/blog-how-long-does-car-detailing-take.webp",
+      "updatedAt": "2026-12-10T01:01:25.279Z"
+    },
+    {
+      "id": "236c0e7c-589d-4f3f-bd12-fe7195b561d4",
+      "title": "7 Maintenance Mistakes in Mobile Auto",
+      "slug": "7-maintenance-mistakes-in-mobile-auto",
+      "url": "/blog/7-maintenance-mistakes-in-mobile-auto",
+      "categorySlug": "ceramic-coating",
+      "categoryName": "Ceramic Coating",
+      "tags": [],
+      "excerpt": "Avoiding the 7 maintenance mistakes in mobile auto care helps Northern New Jersey drivers protect paint, coatings, and interiors between professional visits.",
+      "featuredImageUrl": "/assets/cpt/blog-7-maintenance-mistakes-in-mobile-auto.webp",
+      "updatedAt": "2026-12-10T01:01:25.279Z"
+    },
+    {
+      "id": "b21527b8-3feb-4f7c-8d14-312fa4423e96",
+      "title": "What Affects Mobile Auto Detailing Pricing?",
+      "slug": "what-affects-mobile-auto-detailing-pricing",
+      "url": "/blog/what-affects-mobile-auto-detailing-pricing",
+      "categorySlug": "exterior-detailing",
+      "categoryName": "Exterior Detailing",
+      "tags": [],
+      "excerpt": "Mobile auto detailing pricing depends on vehicle condition, package level, location, and add-on services, and this guide explains each factor clearly.",
+      "featuredImageUrl": "/assets/cpt/blog-what-affects-mobile-auto-detailing-pricing.webp",
+      "updatedAt": "2026-12-10T01:01:25.279Z"
+    },
+    {
+      "id": "1d5b1720-921f-42f1-befd-a049f3c26a38",
+      "title": "How to Maintain Exterior Detailing Results?",
+      "slug": "how-to-maintain-exterior-detailing-results",
+      "url": "/blog/how-to-maintain-exterior-detailing-results",
+      "categorySlug": "exterior-detailing",
+      "categoryName": "Exterior Detailing",
+      "tags": [],
+      "excerpt": "Keeping a freshly detailed vehicle looking its best comes down to washing habits, drying technique, protection layers, and seasonal care routines.",
+      "featuredImageUrl": "/assets/cpt/blog-how-to-maintain-exterior-detailing-results.webp",
+      "updatedAt": "2026-12-10T01:01:25.279Z"
+    },
+    {
+      "id": "71121861-8a03-4544-8f0c-fc6d17fc4237",
+      "title": "Mobile Auto Detailing Planning in Basking",
+      "slug": "mobile-auto-detailing-planning-in-basking",
+      "url": "/blog/mobile-auto-detailing-planning-in-basking",
+      "categorySlug": "fleet-detailing",
+      "categoryName": "Fleet Detailing",
+      "tags": [],
+      "excerpt": "Smart mobile auto detailing planning in Basking helps homeowners and fleet managers schedule quality service without disrupting their day.",
+      "featuredImageUrl": "/assets/cpt/blog-mobile-auto-detailing-planning-in-basking.webp",
+      "updatedAt": "2026-12-10T01:01:25.279Z"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "postTypeSlug": "service-areas",
+  "routePrefix": "/service-areas",
+  "includeParentSlug": true,
+  "generatedAt": "2026-12-10T16:25:14.451Z",
+  "posts": [
+    {
+      "id": "e633fd6c-36f9-4984-a0f8-0c5ff5c335d6",
+      "title": "Basking Ridge, NJ",
+      "slug": "basking-ridge-nj",
+      "url": "/service-areas/basking-ridge-nj",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Professional mobile auto detailing that comes to your driveway in Basking Ridge.",
+      "featuredImageUrl": "/assets/cpt/a3f030e2a0b1a170.webp",
+      "updatedAt": "2026-12-10T16:21:08.630Z"
+    },
+    {
+      "id": "c48ed4c4-78f0-484d-a2dd-ca6d8924f3f0",
+      "title": "Belleville, NJ",
+      "slug": "belleville-nj",
+      "url": "/service-areas/belleville-nj",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Professional mobile auto detailing in Belleville that comes to your driveway, office, or curb.",
+      "featuredImageUrl": "/assets/cpt/60eab4c701f5535e.webp",
+      "updatedAt": "2026-12-10T16:21:02.769Z"
+    },
+    {
+      "id": "a2972042-36f1-4ef3-95f1-2ff2122c1a34",
+      "title": "Bernardsville, NJ",
+      "slug": "bernardsville-nj",
+      "url": "/service-areas/bernardsville-nj",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Daniell's Auto Care brings professional mobile auto detailing directly to Bernardsville homes and workplaces.",
+      "featuredImageUrl": "/assets/cpt/d38db98a484fbf96.webp",
+      "updatedAt": "2026-12-10T16:21:04.123Z"
+    },
+    {
+      "id": "02eee6f0-e615-41c5-bd96-2458215cc3eb",
+      "title": "Bloomfield, NJ",
+      "slug": "bloomfield-nj",
+      "url": "/service-areas/bloomfield-nj",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Showroom-level detailing delivered to your driveway in Bloomfield.",
+      "featuredImageUrl": "/assets/cpt/a3f0c849ef1880ab.webp",
+      "updatedAt": "2026-12-10T16:21:36.956Z"
+    },
+    {
+      "id": "eea1642f-8e34-4376-8ad0-5a299dd35410",
+      "title": "Chatham, NJ",
+      "slug": "chatham-nj",
+      "url": "/service-areas/chatham-nj",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Daniell's Auto Care brings showroom-level mobile auto detailing in Chatham straight to your driveway.",
+      "featuredImageUrl": "/assets/cpt/10bc3ade13ee75a9.webp",
+      "updatedAt": "2026-12-10T16:21:29.190Z"
+    },
+    {
+      "id": "09c1f216-3a05-47ff-9d80-2a56893803d4",
+      "title": "Clifton, NJ",
+      "slug": "clifton-nj",
+      "url": "/service-areas/clifton-nj",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Daniell's Auto Care brings professional mobile auto detailing in Clifton straight to your home or office. Showroom-level results, zero shop visits required.",
+      "featuredImageUrl": "/assets/cpt/8eecdd72df3d2615.webp",
+      "updatedAt": "2026-12-10T16:21:34.504Z"
+    },
+    {
+      "id": "b9252981-ab08-4978-81a7-0bced01e8de8",
+      "title": "Englewood Cliffs, NJ",
+      "slug": "englewood-cliffs-nj",
+      "url": "/service-areas/englewood-cliffs-nj",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Daniell's Auto Care brings professional mobile auto detailing in Englewood Cliffs directly to your driveway.",
+      "featuredImageUrl": "/assets/cpt/6ae1543ef52f064c.webp",
+      "updatedAt": "2026-12-10T16:21:45.764Z"
+    },
+    {
+      "id": "368c980f-6a51-4a55-b64a-26834c77fec2",
+      "title": "Florham Park, NJ",
+      "slug": "florham-park-nj",
+      "url": "/service-areas/florham-park-nj",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Daniell's Auto Care brings professional mobile auto detailing in Florham Park straight to your driveway.",
+      "featuredImageUrl": "/assets/cpt/992a15781abdad5a.webp",
+      "updatedAt": "2026-12-10T16:21:50.543Z"
+    },
+    {
+      "id": "3e365a28-3aaf-4abe-9027-c7bd5004b25c",
+      "title": "Franklin Lakes, NJ",
+      "slug": "franklin-lakes-nj",
+      "url": "/service-areas/franklin-lakes-nj",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Professional mobile auto detailing in Franklin Lakes, delivered right to your driveway.",
+      "featuredImageUrl": "/assets/cpt/761d676f2383a42a.webp",
+      "updatedAt": "2026-12-10T16:22:59.404Z"
+    },
+    {
+      "id": "14aa3590-1170-407c-909a-ac4eb7611276",
+      "title": "Kearny, NJ",
+      "slug": "kearny-nj",
+      "url": "/service-areas/kearny-nj",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Daniell's Auto Care brings professional mobile auto detailing in Kearny directly to your driveway.",
+      "featuredImageUrl": "/assets/cpt/8527e5b99f480d0c.webp",
+      "updatedAt": "2026-12-10T16:21:59.729Z"
+    }
+  ]
+}

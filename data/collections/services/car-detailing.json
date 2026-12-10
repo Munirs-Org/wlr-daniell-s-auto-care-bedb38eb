@@ -1,0 +1,325 @@
+{
+  "id": "5187986a-dbfc-4dd4-8433-53e0e502d6f3",
+  "title": "Car Detailing",
+  "slug": "car-detailing",
+  "primaryKeyword": "car detailing",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Get a Free Quote for Car Detailing Today",
+      "buttonLink": "/contact?service=Car%20Detailing",
+      "buttonText": "Get a Free Quote",
+      "description": "Join drivers across Basking Ridge, Clifton, Chatham, and beyond who trust Daniell's Auto Care for showroom-level mobile detailing. Request your free quote and we will bring the shine to you."
+    },
+    "faqs": [
+      {
+        "answer": "Yes. Daniell's Auto Care is a fully mobile detailing service covering Basking Ridge, Belleville, Bernardsville, Bloomfield, Chatham, Clifton, Englewood Cliffs, Florham Park, Franklin Lakes, and Kearny. Our units carry their own water and power, so no hookups are needed at your location.",
+        "question": "Do you come to my home or office?"
+      },
+      {
+        "answer": "For most Northern New Jersey drivers, a full detail every season with maintenance washes in between keeps paint and interior in top condition. Vehicles parked outdoors or driven daily on salted winter roads benefit from more frequent interior extraction and protective sealant refreshes.",
+        "question": "How often should I get my car detailed?"
+      },
+      {
+        "answer": "A car wash removes loose surface dirt. Car detailing is a restorative process: clay bar decontamination, paint correction for swirls and oxidation, deep interior extraction, and protective layers that preserve gloss and resale value for months, not days.",
+        "question": "What is the difference between detailing and a car wash?"
+      },
+      {
+        "answer": "Yes. Our interior detailing uses steam sanitation, professional extractors, and enzymatic odor treatments to lift embedded pet hair, food and coffee stains, and lingering odors from carpets, upholstery, and headliners.",
+        "question": "Can you remove pet hair, stains, and odors from my interior?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Car%20Detailing",
+      "ctaText": "Get a Free Quote",
+      "headline": "Car Detailing",
+      "subheadline": "Professional mobile car detailing delivered to your driveway across Northern New Jersey. From deep interior restoration to ceramic-grade exterior protection, we bring showroom results to you."
+    },
+    "phone": "+19739167868",
+    "slots": {
+      "internal_links": "Explore our full lineup on /services, upgrade protection with /services/ceramic-coating, or book directly through /contact. We also serve each community with dedicated local pages: /local-services/car-detailing-basking-ridge, /local-services/car-detailing-belleville, /local-services/car-detailing-bernardsville, /local-services/car-detailing-bloomfield, /local-services/car-detailing-chatham, and /local-services/car-detailing-clifton."
+    },
+    "excerpt": "Professional mobile car detailing delivered to your driveway across Northern New Jersey. From deep interior restoration to ceramic-grade exterior protection, we",
+    "process": {
+      "steps": [
+        {
+          "title": "Request Your Free Quote",
+          "stepNumber": 1,
+          "description": "Tell us your vehicle, location, and goals through our contact form or by phone. We recommend the right package and confirm a time that fits your schedule."
+        },
+        {
+          "title": "We Detail at Your Location",
+          "stepNumber": 2,
+          "description": "Our mobile unit arrives fully equipped and executes the full multi-stage process: decontamination, hand wash, interior extraction, and protection, all at your driveway or workplace."
+        },
+        {
+          "title": "Review and Protect",
+          "stepNumber": 3,
+          "description": "We walk you through the finished results with photo documentation, share maintenance tips, and schedule recurring or ceramic coating upgrades if you want lasting protection."
+        }
+      ],
+      "headline": "Booking to Brilliance in Three Steps"
+    },
+    "features": [
+      {
+        "title": "Fully Mobile Detailing Units",
+        "description": "We bring water, power, and professional equipment to your driveway or office lot in Basking Ridge, Chatham, Franklin Lakes, and every verified service town, so quality detailing never costs you a trip."
+      },
+      {
+        "title": "Paint-Safe Wash Methodology",
+        "description": "Foam pre-soaks, two-bucket hand washing, and plush microfiber technique eliminate the swirl marks and micro-marring that brush washes leave behind on your clear coat."
+      },
+      {
+        "title": "Documented, Checklist-Verified Results",
+        "description": "Every appointment closes with a satisfaction checklist and before-and-after photos, so you can confirm exactly what was cleaned, corrected, and protected on your vehicle."
+      }
+    ],
+    "overview": [
+      "Car detailing at Daniell's Auto Care goes far beyond a standard car wash. Our mobile detailing units arrive fully equipped with deionized water systems, pH-neutral soaps, professional-grade extractors, and paint-safe microfiber technology to restore your vehicle inside and out. Every service is performed at your home or workplace in Basking Ridge, Belleville, Bernardsville, Bloomfield, Chatham, Clifton, Englewood Cliffs, Florham Park, Franklin Lakes, and Kearny.",
+      "Northern New Jersey driving conditions are tough on paint: road salt in winter, pollen and tree sap in spring, and UV exposure year-round. Our detailing methodology addresses each threat in sequence, starting with a two-bucket contact wash and decontamination, then paint correction where needed, and finishing with protective layers that lock in gloss and repel contaminants for months at a time.",
+      "Clients choose Daniell's Auto Care because we document results, not just promises. Before-and-after photos, transparent package breakdowns, and a satisfaction checklist on every job mean you know exactly what was done and why. Whether it is a daily commuter, a weekend luxury vehicle, or a full company fleet, our process scales to deliver consistent, measurable outcomes."
+    ],
+    "sections": [
+      {
+        "id": "challenge",
+        "stats": [
+          {
+            "label": "Hand-finished exterior process",
+            "value": "100%"
+          },
+          {
+            "label": "Verified NJ service towns",
+            "value": "10+"
+          }
+        ],
+        "bullets": [
+          "Hand wash only, never brushes that swirl paint",
+          "Interior extraction reaches seams, vents, and seat rails",
+          "Protection tailored to NJ weather cycles",
+          "Fully mobile service at your home or office"
+        ],
+        "eyebrow": "The Real Problem",
+        "heading": "Why Car Detailing Matters in Northern New Jersey",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Automatic tunnel washes use recycled water and stiff brushes that induce swirl marks and leave behind a film of dirt and wax residue. Over months, that micro-marring dulls your clear coat and reduces resale value. Proper car detailing reverses this damage with a controlled, hand-washed process that treats every panel, seam, and trim piece individually.",
+          "Interiors face their own assault: UV rays crack leather and dashboards, road salt tracks into carpets, and spilled coffee or pet hair embeds deep in upholstery. Our interior detailing uses steam extraction, pH-balanced leather conditioners, and compressed-air detail work in vents, crevices, and seat rails to restore a factory-fresh cabin rather than a surface-level wipe-down."
+        ]
+      },
+      {
+        "id": "process-scope",
+        "stats": [
+          {
+            "label": "Stages in every full detail",
+            "value": "7+"
+          },
+          {
+            "label": "Typical full-detail duration",
+            "value": "2–4 hrs"
+          }
+        ],
+        "bullets": [
+          "Foam pre-soak lifts grit before contact washing",
+          "Clay bar decontamination removes bonded fallout",
+          "Steam sanitation for interiors and high-touch surfaces",
+          "UV-safe dressings protect trim and tires"
+        ],
+        "eyebrow": "How We Execute",
+        "heading": "Our Detailing Process, Step by Step",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "Every car detailing appointment follows a documented multi-stage system. We begin with wheel and lower-panel decontamination, since brake dust is the most abrasive contaminant on the vehicle. Next comes a foam pre-soak that lifts grit off the paint before any mitt touches the surface, followed by a two-bucket hand wash with grit guards to keep contaminants off the paint.",
+          "After the wash, we perform chemical and mechanical decontamination using iron removers and clay bars to strip bonded fallout the eye cannot see. Glass is polished inside and out, trim is dressed with UV inhibitors, and interiors receive steam sanitation. The result is a vehicle that is genuinely clean at the microscopic level, not just visually improved."
+        ]
+      },
+      {
+        "id": "outcomes",
+        "stats": [
+          {
+            "label": "Swirl mark reduction typical",
+            "value": "70–90%"
+          },
+          {
+            "label": "Sealant protection lifespan",
+            "value": "6+ mo"
+          }
+        ],
+        "table": {
+          "rows": [
+            [
+              "Maintenance Detail",
+              "Monthly upkeep",
+              "Hand wash, interior wipe-down, tire dressing"
+            ],
+            [
+              "Full Detail",
+              "Seasonal reset",
+              "Clay bar, deep interior extraction, wax or sealant"
+            ],
+            [
+              "Correction + Ceramic",
+              "Showroom finish",
+              "Paint correction, ceramic coating, multi-year protection"
+            ]
+          ],
+          "headers": [
+            "Package",
+            "Best For",
+            "Key Deliverables"
+          ]
+        },
+        "bullets": [
+          "Before-and-after photo documentation on every job",
+          "Swirl reduction up to 90% with paint correction",
+          "Fleet scheduling available across all service towns",
+          "Optional ceramic coating upgrade for long-term protection"
+        ],
+        "eyebrow": "What You Get",
+        "heading": "Deliverables and Measurable Results",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "A completed detail from Daniell's Auto Care delivers tangible, inspectable outcomes: 70–90% swirl mark reduction on corrected paint, water beading that lasts months with optional ceramic-grade sealants, and interiors free of stains, odors, and embedded debris. We document each vehicle with before-and-after photos so you can verify the transformation panel by panel.",
+          "For fleet managers in Clifton, Kearny, and Bloomfield, consistent detailing translates into brand presentation and asset preservation. Scheduled fleet detailing keeps vehicles resale-ready, projects professionalism to customers, and catches small issues like chips or trim damage before they become expensive repairs."
+        ]
+      },
+      {
+        "id": "decision",
+        "bullets": [
+          "Match package to vehicle usage, not price alone",
+          "Correct paint defects before locking them under coating",
+          "Insist on documented, photo-verified results",
+          "Free on-site assessment before any commitment"
+        ],
+        "eyebrow": "Choosing Wisely",
+        "heading": "How to Choose the Right Detailing Package",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "The right package depends on your vehicle's condition and how you use it. A garage-kept weekend car may only need maintenance detailing, while a daily commuter on Route 24 or the Garden State Parkway accumulates salt, bugs, and brake dust that warrant a full detail each season. Vehicles with visible swirls or oxidation benefit most from paint correction before any protective coating is applied.",
+          "Ask any detailer three questions: Is the wash contact-safe and hand-finished? Is decontamination performed before protection? Are results documented? Daniell's Auto Care answers yes to all three, and we back it with transparent pricing and a satisfaction checklist. If you are unsure which tier fits, we will assess your vehicle on-site and recommend only what it genuinely needs."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Basking Ridge, NJ",
+      "Belleville, NJ",
+      "Bernardsville, NJ",
+      "Bloomfield, NJ",
+      "Chatham, NJ",
+      "Clifton, NJ",
+      "Englewood Cliffs, NJ",
+      "Florham Park, NJ",
+      "Franklin Lakes, NJ",
+      "Kearny, NJ"
+    ],
+    "featuredImageUrl": "/assets/cpt/services-car-detailing.webp",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2,
+    "relatedLinks": [
+      {
+        "label": "Car Detailing in Basking Ridge",
+        "href": "/local-services/car-detailing-basking-ridge",
+        "kind": "local_service"
+      },
+      {
+        "label": "Car Detailing in Belleville",
+        "href": "/local-services/car-detailing-belleville",
+        "kind": "local_service"
+      },
+      {
+        "label": "Car Detailing in Bernardsville",
+        "href": "/local-services/car-detailing-bernardsville",
+        "kind": "local_service"
+      },
+      {
+        "label": "Car Detailing in Bloomfield",
+        "href": "/local-services/car-detailing-bloomfield",
+        "kind": "local_service"
+      },
+      {
+        "label": "Car Detailing in Chatham",
+        "href": "/local-services/car-detailing-chatham",
+        "kind": "local_service"
+      },
+      {
+        "label": "Car Detailing in Clifton",
+        "href": "/local-services/car-detailing-clifton",
+        "kind": "local_service"
+      }
+    ]
+  },
+  "featuredImageUrl": "/assets/cpt/services-car-detailing.webp",
+  "seoMetadata": {
+    "h1": "Car Detailing",
+    "firstH2": "Explore Car Detailing",
+    "schemas": [
+      {
+        "url": "https://wlr-daniell-s-auto-care-bedb38eb.vercel.app/services/car-detailing",
+        "name": "Car Detailing",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Daniell's Auto Care",
+          "@type": "LocalBusiness",
+          "telephone": "+19739167868"
+        },
+        "description": "Discover car detailing with Daniell's Auto Care. Featuring verified standards and dedicated client care in Basking Ridge. Call our team now.",
+        "serviceType": "car detailing"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "Do you come to my home or office?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Daniell's Auto Care is a fully mobile detailing service covering Basking Ridge, Belleville, Bernardsville, Bloomfield, Chatham, Clifton, Englewood Cliffs, Florham Park, Franklin Lakes, and Kearny. Our units carry their own water and power, so no hookups are needed at your location.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How often should I get my car detailed?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "For most Northern New Jersey drivers, a full detail every season with maintenance washes in between keeps paint and interior in top condition. Vehicles parked outdoors or driven daily on salted winter roads benefit from more frequent interior extraction and protective sealant refreshes.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What is the difference between detailing and a car wash?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "A car wash removes loose surface dirt. Car detailing is a restorative process: clay bar decontamination, paint correction for swirls and oxidation, deep interior extraction, and protective layers that preserve gloss and resale value for months, not days.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can you remove pet hair, stains, and odors from my interior?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Our interior detailing uses steam sanitation, professional extractors, and enzymatic odor treatments to lift embedded pet hair, food and coffee stains, and lingering odors from carpets, upholstery, and headliners.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-daniell-s-auto-care-bedb38eb.vercel.app",
+        "name": "Daniell's Auto Care",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "telephone": "+19739167868",
+        "description": "Discover car detailing with Daniell's Auto Care. Featuring verified standards and dedicated client care in Basking Ridge. Call our team now."
+      }
+    ],
+    "metaTitle": "Daniell's Auto Care: Car Detailing (Official Site) |...",
+    "keywordDensity": 1.31,
+    "primaryKeyword": "car detailing",
+    "metaDescription": "Discover car detailing with Daniell's Auto Care. Featuring verified standards and dedicated client care in Basking Ridge. Call our team now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-10T01:01:27.694Z"
+}

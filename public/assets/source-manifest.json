@@ -1,0 +1,138 @@
+{
+  "version": "1.0.0",
+  "totalAssets": 22,
+  "assets": [
+    {
+      "slot": "01-crawled-og-84b7b72f414a",
+      "targetFile": "/assets/images/01-crawled-og-84b7b72f414a.webp",
+      "sourceFile": "website-images/01-crawled-og-84b7b72f414a.webp",
+      "sha256": "84b7b72f414a5108cb08f43470fc71ea1cef266105245b75dd9dc5c8a3241032"
+    },
+    {
+      "slot": "02-crawled-hero-9f2b42ba649e",
+      "targetFile": "/assets/images/02-crawled-hero-9f2b42ba649e.webp",
+      "sourceFile": "website-images/02-crawled-hero-9f2b42ba649e.webp",
+      "sha256": "9f2b42ba649ed6af1e8d160af79f2199991bfea838de3aa8bb1b5fdadfa73b28"
+    },
+    {
+      "slot": "03-crawled-honda-dog-hair-after-3dded4da2506",
+      "targetFile": "/assets/images/03-crawled-honda-dog-hair-after-3dded4da2506.webp",
+      "sourceFile": "website-images/03-crawled-honda-dog-hair-after-3dded4da2506.webp",
+      "sha256": "3dded4da2506f19820a5698791406c8e22d9911b8ade934720aac18769a37c0f"
+    },
+    {
+      "slot": "04-crawled-honda-dog-hair-before-7668b95ecddc",
+      "targetFile": "/assets/images/04-crawled-honda-dog-hair-before-7668b95ecddc.webp",
+      "sourceFile": "website-images/04-crawled-honda-dog-hair-before-7668b95ecddc.webp",
+      "sha256": "7668b95ecddcefb1d950dfdc3c19d15c7f0c8e0c7140d8c0262712013d84300e"
+    },
+    {
+      "slot": "05-crawled-jeep-mold-after-a0e3ce17abd0",
+      "targetFile": "/assets/images/05-crawled-jeep-mold-after-a0e3ce17abd0.webp",
+      "sourceFile": "website-images/05-crawled-jeep-mold-after-a0e3ce17abd0.webp",
+      "sha256": "a0e3ce17abd0b4e2ece514e3c7d0ed238d3f1bfb210f94e1138c62fc5d75cf0f"
+    },
+    {
+      "slot": "06-crawled-jeep-mold-before-b0f84d034cfc",
+      "targetFile": "/assets/images/06-crawled-jeep-mold-before-b0f84d034cfc.webp",
+      "sourceFile": "website-images/06-crawled-jeep-mold-before-b0f84d034cfc.webp",
+      "sha256": "b0f84d034cfcfcbd32b94e7f1aa4903418875ea5b51d5056b43e67ac1d8a4643"
+    },
+    {
+      "slot": "about__features__card-image-3",
+      "targetFile": "/assets/images/about__features__card-image-3.jpg",
+      "sourceFile": "website-images/about__features__card-image-3.jpg",
+      "sha256": "0917e523e3fcfafeb431e7947ad1d0ebb795887b3fdcefdcb9a88d9423798235"
+    },
+    {
+      "slot": "about__features__card-image",
+      "targetFile": "/assets/images/about__features__card-image.jpg",
+      "sourceFile": "website-images/about__features__card-image.jpg",
+      "sha256": "ffcd7f2955e8b65cc92a976b6f735104cc0b7d57c00effc5133df7853c43598b"
+    },
+    {
+      "slot": "about__features-2__card-image",
+      "targetFile": "/assets/images/about__features-2__card-image.jpg",
+      "sourceFile": "website-images/about__features-2__card-image.jpg",
+      "sha256": "26fffaae9e9e9fc28eac43237c5db8754a736469befca88ffa966d540531fcee"
+    },
+    {
+      "slot": "about__hero__background",
+      "targetFile": "/assets/images/about__hero__background.jpg",
+      "sourceFile": "website-images/about__hero__background.jpg",
+      "sha256": "8a8b2c3dca1c3c61e5687c6cdcc8575953dbf80e352cd2f493ce5aec65a35780"
+    },
+    {
+      "slot": "about__testimonials__card-image-2",
+      "targetFile": "/assets/images/about__testimonials__card-image-2.jpg",
+      "sourceFile": "website-images/about__testimonials__card-image-2.jpg",
+      "sha256": "35b5ff49a2f38256eedbd3338a01d1b1f83476b50c3ccca1d871123e87d4bfb8"
+    },
+    {
+      "slot": "about__testimonials__card-image-3",
+      "targetFile": "/assets/images/about__testimonials__card-image-3.jpg",
+      "sourceFile": "website-images/about__testimonials__card-image-3.jpg",
+      "sha256": "99611d60c624c3002d4e1757fe1330034820d542171f3b90b124407a363f0f95"
+    },
+    {
+      "slot": "about__testimonials__card-image-4",
+      "targetFile": "/assets/images/about__testimonials__card-image-4.jpg",
+      "sourceFile": "website-images/about__testimonials__card-image-4.jpg",
+      "sha256": "196dffec9fba1577ada008833e47256af975e0c7e6b4f810ae095d64420693bc"
+    },
+    {
+      "slot": "about__testimonials__card-image",
+      "targetFile": "/assets/images/about__testimonials__card-image.jpg",
+      "sourceFile": "website-images/about__testimonials__card-image.jpg",
+      "sha256": "167392f3ef7d7c96410c24db3d0c79334f3b286feda590cf14102ecf0b25651f"
+    },
+    {
+      "slot": "before-and-after__features__card-image",
+      "targetFile": "/assets/images/before-and-after__features__card-image.jpg",
+      "sourceFile": "website-images/before-and-after__features__card-image.jpg",
+      "sha256": "bc9b2573026aa67380d93e35b52523b987d0db81e69ad2a31212faa722740fd8"
+    },
+    {
+      "slot": "before-and-after__hero__background",
+      "targetFile": "/assets/images/before-and-after__hero__background.jpg",
+      "sourceFile": "website-images/before-and-after__hero__background.jpg",
+      "sha256": "51fe6c1b72e1f3c1078d11458e668ec0ae231ce1df6b7dfa656517f447c27864"
+    },
+    {
+      "slot": "blog__hero__background",
+      "targetFile": "/assets/images/blog__hero__background.jpg",
+      "sourceFile": "website-images/blog__hero__background.jpg",
+      "sha256": "174c262424cc826791cad597b5391f2d12477aebb5da2829c6c1eb634f053b2c"
+    },
+    {
+      "slot": "fleet-detailing__hero__background",
+      "targetFile": "/assets/images/fleet-detailing__hero__background.jpg",
+      "sourceFile": "website-images/fleet-detailing__hero__background.jpg",
+      "sha256": "fa85ae683770ac04d045acd53748782cc229ec523ff18455e8f91f4370c4a6f6"
+    },
+    {
+      "slot": "home__testimonials__card-image-2",
+      "targetFile": "/assets/images/home__testimonials__card-image-2.jpg",
+      "sourceFile": "website-images/home__testimonials__card-image-2.jpg",
+      "sha256": "0e1b83b344f7e179ab07ac3bb1f386538e284a745bf49690c60d106b0f8b7c58"
+    },
+    {
+      "slot": "service-areas__hero__background",
+      "targetFile": "/assets/images/service-areas__hero__background.jpg",
+      "sourceFile": "website-images/service-areas__hero__background.jpg",
+      "sha256": "27d3fe4c0b61f714d8d6f5ff537082d8f8ebdecedeb49bb5ee29741ceb3bb817"
+    },
+    {
+      "slot": "services__features__card-image-2",
+      "targetFile": "/assets/images/services__features__card-image-2.jpg",
+      "sourceFile": "website-images/services__features__card-image-2.jpg",
+      "sha256": "03c7e0e6388fdc7384cbeb06f5a1a853e40461cd7e58b40520e7a7a55b7eebb2"
+    },
+    {
+      "slot": "services__hero__background",
+      "targetFile": "/assets/images/services__hero__background.jpg",
+      "sourceFile": "website-images/services__hero__background.jpg",
+      "sha256": "087bd6ad35ace366b5cb3d177e531895e556fed8dcdc578407dcc6648c37986c"
+    }
+  ]
+}
