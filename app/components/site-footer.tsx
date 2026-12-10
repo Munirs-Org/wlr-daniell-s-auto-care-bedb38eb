@@ -25,7 +25,7 @@ export default function SiteFooter({ className = "" }: { className?: string; the
             <img src="/assets/brand/logo.png" alt="Daniell's Auto Care" loading="eager" decoding="sync" className="h-9 sm:h-10 w-auto max-w-[200px] object-contain" />
             <span className="sr-only">Daniell&apos;s Auto Care</span>
           </Link>
-          <p className="mt-4 max-w-[28ch] text-sm leading-relaxed text-[var(--color-border)]">Mobile auto detailing and paint protection in Northern NJ.</p>
+          <p className="mt-4 max-w-[28ch] text-sm leading-relaxed text-white">Mobile auto detailing and paint protection in Northern NJ.</p>
         </div>
         {columns.map(({ title, links }) => (
           <nav key={title} aria-label={title} className="min-w-0">
@@ -47,7 +47,7 @@ export default function SiteFooter({ className = "" }: { className?: string; the
         </div>
       </div>
       <div className="border-t border-[color-mix(in_srgb,var(--color-border)_24%,transparent)]">
-        <p className="mx-auto w-full max-w-7xl px-6 py-5 text-sm text-[var(--color-border)]">{typeof legal === "string" && legal.trim() ? legal : "© 2026 Daniell's Auto Care. All rights reserved."}</p>
+        <p className="mx-auto w-full max-w-7xl px-6 py-5 text-sm text-white">{typeof legal === "string" && legal.trim() ? legal : "© 2026 Daniell's Auto Care. All rights reserved."}</p>
       </div>
     </footer>
   );

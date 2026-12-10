@@ -56,7 +56,7 @@ export default function GalleryQuoteForm() {
             </p>
             <Link
               href="/contact"
-              className="mt-5 inline-flex items-center gap-2 text-sm font-medium text-white underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)]"
+              className="mt-5 inline-flex items-center gap-2 text-sm font-medium underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)] text-white"
             >
               Other Ways to Contact Us
               <span aria-hidden="true">&rarr;</span>
@@ -70,7 +70,7 @@ export default function GalleryQuoteForm() {
                 <p className="mt-2 text-sm text-muted-foreground">
                   Thank you. We will review your vehicle details and follow up shortly. For anything
                   urgent, use our{" "}
-                  <Link href="/contact" className="text-[var(--primary)] underline-offset-4 hover:underline">
+                  <Link href="/contact" className="underline-offset-4 hover:underline text-white">
                     contact page
                   </Link>
                   .
@@ -103,7 +103,7 @@ export default function GalleryQuoteForm() {
                 <div className="grid gap-4 sm:grid-cols-2">
                   <div className="space-y-1.5">
                     <Label htmlFor="gallery-quote-phone" className="text-xs font-medium text-foreground">
-                      Phone <span className="text-muted-foreground">(optional)</span>
+                      Phone <span className="text-white">(optional)</span>
                     </Label>
                     <Input
                       id="gallery-quote-phone"
@@ -166,7 +166,7 @@ export default function GalleryQuoteForm() {
 
                 <div className="space-y-1.5">
                   <Label htmlFor="gallery-quote-details" className="text-xs font-medium text-foreground">
-                    Details <span className="text-muted-foreground">(optional)</span>
+                    Details <span className="text-white">(optional)</span>
                   </Label>
                   <Textarea
                     id="gallery-quote-details"

@@ -87,7 +87,7 @@ export default function ServiceAreasServiceAreaQuoteForm() {
               Prefer to talk it through?{" "}
               <Link
                 href="/contact"
-                className="font-medium text-white underline-offset-4 hover:underline focus-visible:ring-2 focus-visible:ring-[#3472d8]"
+                className="font-medium underline-offset-4 hover:underline focus-visible:ring-2 focus-visible:ring-[#3472d8] text-white"
               >
                 Contact Us
               </Link>

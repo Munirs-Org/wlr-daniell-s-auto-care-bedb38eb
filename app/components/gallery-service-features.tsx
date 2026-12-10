@@ -49,7 +49,7 @@ export default function GalleryServiceFeatures() {
           >
             Explore Mobile Auto Detailing Gallery
           </h2>
-          <p className="mt-3 text-base text-[var(--color-border,#d6d3cb)]">
+          <p className="mt-3 text-base text-white">
             Look closely at the paint, glass, and film on real detailing jobs.
           </p>
         </div>

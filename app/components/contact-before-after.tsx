@@ -30,7 +30,7 @@ export default function ContactBeforeAfter() {
         >
           Before and After Detailing
         </h2>
-        <p className="mt-3 max-w-[65ch] text-base font-normal text-[var(--color-muted,#d6d3cb)]">
+        <p className="mt-3 max-w-[65ch] text-base font-normal text-white">
           See a Honda interior before and after pet hair removal.
         </p>
 

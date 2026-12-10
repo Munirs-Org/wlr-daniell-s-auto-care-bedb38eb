@@ -67,6 +67,12 @@ export default function HomeServiceFeatureGrid() {
       aria-labelledby="services-heading"
       className="wlr-bg-editorial-rules bg-[var(--background)] py-[clamp(40px,3.75vw,72px)]"
     >
+      <style>{`
+        body:has(#services-heading) footer p.mt-4[class~="max-w-[28ch]"],
+        body:has(#services-heading) footer nav:is([aria-label="Services"], [aria-label="Service Areas"], [aria-label="Company"]) ul a {
+          color: #ffffff;
+        }
+      `}</style>
       <div className="mx-auto max-w-7xl px-6 md:px-12">
         <div className="max-w-2xl">
           <h2
@@ -121,7 +127,7 @@ export default function HomeServiceFeatureGrid() {
                 <h3 className="mt-1.5 line-clamp-2 text-balance text-xl font-semibold text-white">
                   {card.title}
                 </h3>
-                <p className="mt-2 text-base font-normal leading-relaxed text-[var(--color-border)]">
+                <p className="mt-2 text-base font-normal leading-relaxed text-white">
                   {card.description}
                 </p>
                 <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-white">

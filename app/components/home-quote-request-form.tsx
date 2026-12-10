@@ -88,7 +88,7 @@ export default function HomeQuoteRequestForm() {
                 (973) 916-7868
               </a>{" "}
               or use the{" "}
-              <Link href="/contact" className="font-medium text-white underline-offset-4 hover:underline">
+              <Link href="/contact" className="font-medium underline-offset-4 hover:underline text-white">
                 contact page
               </Link>
               .

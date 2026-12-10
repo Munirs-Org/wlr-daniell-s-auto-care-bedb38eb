@@ -83,7 +83,7 @@ export default function ServicesServiceQuoteForm() {
             <h2 id="quote-heading" className="text-3xl font-bold text-white md:text-4xl">
               Request a Detailing Quote
             </h2>
-            <p className="mt-4 text-base font-normal leading-relaxed text-[var(--color-border)]">
+            <p className="mt-4 text-base font-normal leading-relaxed text-white">
               Share your vehicle, ZIP code, and requested service so we can confirm options and availability.
             </p>
             <ol className="mt-8 space-y-6">
@@ -228,7 +228,7 @@ export default function ServicesServiceQuoteForm() {
               </Button>
               <Link
                 href="/contact"
-                className="text-sm font-medium text-white underline-offset-4 hover:underline"
+                className="text-sm font-medium underline-offset-4 hover:underline text-white"
               >
                 Prefer the contact page? Reach us there.
               </Link>

@@ -75,7 +75,7 @@ export default function ContactServiceFeatures() {
                 <p className="mt-2 text-base font-normal leading-relaxed text-[var(--muted-foreground,#d6d3cb)]">
                   {card.body}
                 </p>
-                <span className="mt-auto inline-flex items-center gap-2 pt-5 text-sm font-medium text-[var(--primary)]">
+                <span className="mt-auto inline-flex items-center gap-2 pt-5 text-sm font-medium text-white">
                   View service
                   <ArrowRight
                     aria-hidden="true"
