@@ -72,14 +72,14 @@ export default function HomeQuoteRequestForm() {
       <div className="mx-auto max-w-7xl px-6 md:px-12">
         <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,2.25fr)]">
           <div className="min-w-0">
-            <p className="text-sm font-medium text-[var(--primary)]">Free Quote</p>
+            <p className="text-sm font-medium text-white">Free Quote</p>
             <h2 id="quote-heading" className="mt-2 text-3xl font-semibold text-white">
               Get a Free Quote
             </h2>
-            <p className="mt-3 max-w-[45ch] text-base text-muted-foreground">
+            <p className="mt-3 max-w-[45ch] text-base text-white">
               Share your vehicle, service, and location so we can confirm what can be done on site.
             </p>
-            <p className="mt-4 text-sm text-muted-foreground">
+            <p className="mt-4 text-sm text-white">
               Prefer to talk it through? Call{" "}
               <a
                 href="tel:+19739167868"

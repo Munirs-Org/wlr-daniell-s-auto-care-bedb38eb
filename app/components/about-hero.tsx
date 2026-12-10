@@ -2,14 +2,20 @@ import Link from "next/link";
 
 export default function AboutHero() {
   return (
-    <section className="wlr-bg-editorial-rules bg-[var(--background)] text-[var(--foreground)]">
-      <div className="mx-auto flex min-h-[calc(100svh-4rem)] max-w-7xl flex-col justify-center px-6 py-[clamp(40px,3.75vw,72px)] md:px-12">
-        <div className="grid grid-cols-1 justify-items-center gap-[var(--section-gap,3rem)] text-center">
-          <div className="flex flex-col items-center gap-5">
+    <section id="about-hero" className="wlr-bg-editorial-rules bg-[var(--background)] text-[var(--foreground)]">
+      <style>{`
+        html:has(#about-hero) #our-story :is(p.mt-4, span.mb-1\\.5.inline-flex, p.mt-2.text-base),
+        html:has(#about-hero) footer :is(nav ul, nav a, address, address a, address p) {
+          color: #ffffff;
+        }
+      `}</style>
+      <div className="mx-auto flex min-h-[calc(100svh-5rem)] max-w-7xl flex-col justify-center px-6 py-[clamp(40px,3.75vw,72px)] md:px-12">
+        <div className="grid grid-cols-1 justify-items-center gap-[clamp(1.5rem,3svh,3rem)] text-center">
+          <div className="flex flex-col items-center gap-4">
             <p className="text-sm font-medium uppercase tracking-[0.2em] text-[var(--muted-foreground)]">
               Mobile Detailing in Northern New Jersey
             </p>
-            <h1 className="max-w-[18ch] text-balance text-[clamp(1.75rem,5vw,4rem)] font-bold leading-none">
+            <h1 className="max-w-[22ch] text-balance text-[clamp(2.25rem,4vw,3.5rem)] font-semibold leading-none">
               About Daniell&rsquo;s Auto Care
             </h1>
             <p className="max-w-[52ch] text-balance text-base font-normal text-[var(--muted-foreground)]">
@@ -35,13 +41,13 @@ export default function AboutHero() {
           </div>
 
           <figure className="w-full">
-            <div className="relative aspect-[16/7] w-full overflow-hidden rounded-[var(--radius-lg,14px)] border border-white/10 bg-[var(--surface,#171513)]">
+            <div className="relative aspect-[16/7] w-full overflow-hidden rounded-[var(--radius-lg,14px)] border border-white/10 bg-black md:max-h-[clamp(13rem,calc(100svh-26rem),32rem)]">
               <img
                 src="/assets/images/about__hero__background.jpg"
                 alt="Front three-quarter view of a detailed vehicle"
                 loading="eager"
                 decoding="sync"
-                className="absolute inset-0 h-full w-full object-cover"
+                className="absolute inset-0 h-full w-full object-cover object-bottom max-[767px]:object-contain"
               />
             </div>
             <figcaption className="mt-3 text-sm text-[var(--muted-foreground)]">

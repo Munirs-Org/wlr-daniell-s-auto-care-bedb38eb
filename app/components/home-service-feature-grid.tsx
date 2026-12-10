@@ -81,7 +81,7 @@ export default function HomeServiceFeatureGrid() {
           >
             Explore Mobile Auto Detailing In Basking Ridge
           </h2>
-          <p className="mt-3 text-base font-normal leading-relaxed text-[var(--color-border)]">
+          <p className="mt-3 text-base font-normal leading-relaxed text-white">
             Choose the care your vehicle needs.
           </p>
         </div>
