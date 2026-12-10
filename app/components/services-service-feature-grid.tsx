@@ -18,7 +18,7 @@ export default function ServicesServiceFeatureGrid() {
           >
             Explore Auto Detailing Services in Northern NJ
           </h2>
-          <p className="mt-3 text-sm font-normal leading-relaxed text-[var(--color-border,#d6d3cb)] md:text-base">
+          <p className="mt-3 text-sm font-normal leading-relaxed md:text-base text-white">
             Choose the work your vehicle needs, from cabin cleanup to paint
             protection.
           </p>

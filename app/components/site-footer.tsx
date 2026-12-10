@@ -26,7 +26,7 @@ export default function SiteFooter({ className = "" }: SiteFooterProps = {}) {
               <img src="/assets/brand/logo.png" alt="Daniell's Auto Care" loading="eager" decoding="sync" className="h-9 sm:h-10 w-auto max-w-[200px] object-contain" />
               <span className="sr-only">Daniell's Auto Care</span>
             </Link>
-            <p className="mt-4 text-sm leading-relaxed text-[var(--color-border,#d6d3cb)]">Mobile detailing and paint protection in Northern NJ.</p>
+            <p className="mt-4 text-sm leading-relaxed text-white">Mobile detailing and paint protection in Northern NJ.</p>
           </div>
           {columns.map(({ title, links }) => (
             <nav key={title} aria-label={`Footer ${title}`} className="min-w-0">

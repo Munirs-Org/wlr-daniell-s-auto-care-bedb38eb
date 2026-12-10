@@ -6,6 +6,43 @@ export default function HomeHero() {
       className="wlr-bg-editorial-rules bg-[var(--background)] py-[clamp(40px,3.75vw,80px)]"
       aria-labelledby="home-hero-heading"
     >
+      <style>{`
+        body:has(#home-hero-heading) footer :is(h2, p, a, address, address span, ul) {
+          color: #fff !important;
+        }
+        body:has(#home-hero-heading) :is(header button, [aria-labelledby="home-hero-heading"] button, #home-services a[href="/services"])[class*="bg-[var(--primary)]"] {
+          --primary: #3472d8;
+          --primary-foreground: #fff;
+        }
+        body:has(#home-hero-heading) [aria-labelledby="home-fleet-heading"] {
+          background-color: var(--surface, #0d0d0d);
+          border-block: 1px solid rgb(255 255 255 / 10%);
+        }
+        body:has(#home-hero-heading) [aria-labelledby="home-fleet-heading"] :is(h2, p, a, button) {
+          color: #fff;
+        }
+        body:has(#home-hero-heading) [aria-labelledby="home-fleet-heading"] :is(a, button) {
+          --tw-ring-offset-color: var(--surface, #0d0d0d);
+          --tw-ring-color: #fff;
+        }
+        body:has(#home-hero-heading) [aria-labelledby="home-fleet-heading"] button {
+          background-color: transparent;
+          border: 1px solid #3472d8;
+        }
+        body:has(#home-hero-heading) [aria-labelledby="home-fleet-heading"] a {
+          border-color: rgb(255 255 255 / 30%);
+        }
+        body:has(#home-hero-heading) [aria-labelledby="home-fleet-heading"] :is(a, button):hover {
+          background-color: rgb(255 255 255 / 8%);
+        }
+        @media (max-width: 767px) {
+          body:has(#home-hero-heading) :is(header a[href="/"][aria-label], footer a) {
+            display: inline-flex;
+            min-height: 44px;
+            align-items: center;
+          }
+        }
+      `}</style>
       <div className="mx-auto flex max-w-7xl flex-col gap-5 px-6 md:px-12">
         <div className="flex flex-col items-center gap-5 text-center">
           <p className="text-sm font-semibold uppercase tracking-wide text-[var(--primary)]">
@@ -38,12 +75,14 @@ export default function HomeHero() {
             </Link>
           </div>
         </div>
-        <div
-          role="img"
-          aria-label="Studio-lit dark vehicle finish with a soft highlight sweep across the panel"
-          className="relative min-h-[220px] w-full overflow-hidden rounded-[var(--radius-lg,14px)] border border-white/10 bg-[radial-gradient(120%_140%_at_20%_0%,var(--primary,#8a6d3b)_0%,transparent_55%),radial-gradient(90%_120%_at_85%_100%,rgba(255,255,255,0.08)_0%,transparent_60%)] md:min-h-[320px]"
-        >
-          <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_55%,rgba(0,0,0,0.45)_100%)]" />
+        <div className="relative h-[220px] w-full overflow-hidden rounded-[var(--radius-lg,14px)] border border-white/10 md:h-[clamp(220px,calc(100svh-475px),320px)]">
+          <img
+            src="/assets/images/02-crawled-hero-9f2b42ba649e.webp"
+            alt="Dark vehicle under studio lighting"
+            loading="eager"
+            decoding="sync"
+            className="absolute inset-0 h-full w-full object-cover object-center"
+          />
         </div>
       </div>
     </section>

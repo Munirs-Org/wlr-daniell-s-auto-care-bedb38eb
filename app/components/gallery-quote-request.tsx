@@ -43,7 +43,7 @@ export default function GalleryQuoteRequest() {
       <div className="mx-auto w-full max-w-7xl px-6 md:px-12">
         <div className="grid grid-cols-1 gap-8 md:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] md:gap-12">
           <div className="min-w-0">
-            <p className="text-xs font-semibold uppercase tracking-wider text-[var(--color-primary)]">
+            <p className="text-xs font-semibold uppercase tracking-wider text-white">
               Request a Quote
             </p>
             <h2 id="gallery-quote-heading" className="mt-3 text-3xl font-bold text-white">

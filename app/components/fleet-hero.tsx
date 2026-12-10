@@ -7,7 +7,7 @@ export default function FleetHero() {
       aria-labelledby="fleet-hero-heading"
     >
       <div className="mx-auto flex max-w-7xl flex-col items-center px-6 md:px-12">
-        <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[var(--primary)]">
+        <p className="text-sm font-semibold uppercase tracking-[0.2em] text-white">
           Fleet Detailing
         </p>
         <h1

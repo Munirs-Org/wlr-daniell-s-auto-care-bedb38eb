@@ -57,7 +57,7 @@ export default function ContactQuoteHero() {
             </p>
             <a
               href="tel:+19739167868"
-              className="mt-6 inline-flex items-center gap-2 text-base font-medium text-white underline-offset-4 hover:text-[var(--primary)] hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)] rounded-[var(--radius-sm)]"
+              className="mt-6 inline-flex items-center gap-2 text-base font-medium underline-offset-4 hover:text-[var(--primary)] hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)] rounded-[var(--radius-sm)] text-white"
             >
               <Phone className="h-4 w-4 text-[var(--primary)]" aria-hidden="true" />
               <span className="tabular-nums">Call (973) 916-7868</span>
