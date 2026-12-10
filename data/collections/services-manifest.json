@@ -1,0 +1,104 @@
+{
+  "postTypeSlug": "services",
+  "routePrefix": "/services",
+  "includeParentSlug": true,
+  "generatedAt": "2026-12-10T00:43:05.149Z",
+  "posts": [
+    {
+      "id": "5187986a-dbfc-4dd4-8433-53e0e502d6f3",
+      "title": "Car Detailing",
+      "slug": "car-detailing",
+      "url": "/services/car-detailing",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Professional mobile car detailing delivered to your driveway across Northern New Jersey.",
+      "featuredImageUrl": "/assets/cpt/services-car-detailing.webp",
+      "updatedAt": "2026-12-10T00:20:52.213Z"
+    },
+    {
+      "id": "8f3095a7-bd7b-4d28-b727-d6096692defb",
+      "title": "Ceramic Coating",
+      "slug": "ceramic-coating",
+      "url": "/services/ceramic-coating",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Professional-grade ceramic coating applied at your driveway or office across Northern New Jersey.",
+      "featuredImageUrl": "/assets/cpt/services-ceramic-coating.webp",
+      "updatedAt": "2026-12-10T00:20:51.959Z"
+    },
+    {
+      "id": "db4643b4-0e6a-444b-87bf-8396d1e4aa34",
+      "title": "Exterior Detailing",
+      "slug": "exterior-detailing",
+      "url": "/services/exterior-detailing",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Professional exterior detailing that restores gloss, removes embedded grime, and protects your paint.",
+      "featuredImageUrl": "/assets/cpt/services-exterior-detailing.webp",
+      "updatedAt": "2026-12-10T00:20:52.086Z"
+    },
+    {
+      "id": "7660480a-2dac-449a-aa77-29f2724ee195",
+      "title": "Fleet Detailing",
+      "slug": "fleet-detailing",
+      "url": "/services/fleet-detailing",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Professional fleet detailing that keeps every vehicle in your Northern New Jersey fleet clean, protected, and company-ready.",
+      "featuredImageUrl": "/assets/cpt/services-fleet-detailing.webp",
+      "updatedAt": "2026-12-10T00:20:52.342Z"
+    },
+    {
+      "id": "10cef8e7-bfc0-445c-b41d-d217ace85196",
+      "title": "Interior Detailing",
+      "slug": "interior-detailing",
+      "url": "/services/interior-detailing",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Professional mobile interior detailing that restores your cabin to showroom condition at your driveway.",
+      "featuredImageUrl": "/assets/cpt/services-interior-detailing.webp",
+      "updatedAt": "2026-12-10T00:20:52.468Z"
+    },
+    {
+      "id": "bfb64d4d-952f-4e52-ba73-ad4559833c6d",
+      "title": "Paint Correction",
+      "slug": "paint-correction",
+      "url": "/services/paint-correction",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Professional paint correction that removes swirl marks, oxidation, and light scratches from your vehicle's clear coat.",
+      "featuredImageUrl": "/assets/cpt/services-paint-correction.webp",
+      "updatedAt": "2026-12-10T00:20:52.596Z"
+    },
+    {
+      "id": "92511799-8410-4437-bd52-61578c284f21",
+      "title": "Paint Protection Film",
+      "slug": "paint-protection-film",
+      "url": "/services/paint-protection-film",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Invisible, self-healing armor that shields your paint from rock chips, scratches, and road debris.",
+      "featuredImageUrl": "/assets/cpt/services-paint-protection-film.webp",
+      "updatedAt": "2026-12-10T00:20:52.723Z"
+    },
+    {
+      "id": "19ad7c1e-2ebc-4db1-8fc1-a90f1da2735a",
+      "title": "Window Tinting",
+      "slug": "window-tinting",
+      "url": "/services/window-tinting",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Professional window tinting that cuts heat, blocks UV, and sharpens your vehicle's look. Mobile service across Northern New Jersey, done right the first time.",
+      "featuredImageUrl": "/assets/cpt/services-window-tinting.webp",
+      "updatedAt": "2026-12-10T00:20:52.850Z"
+    }
+  ]
+}

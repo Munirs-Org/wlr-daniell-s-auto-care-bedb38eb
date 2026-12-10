@@ -1,0 +1,303 @@
+{
+  "id": "7660480a-2dac-449a-aa77-29f2724ee195",
+  "title": "Fleet Detailing",
+  "slug": "fleet-detailing",
+  "primaryKeyword": "fleet detailing",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Get a Free Fleet Detailing Quote",
+      "buttonLink": "/contact?service=Fleet%20Detailing",
+      "buttonText": "Get a Free Quote",
+      "description": "Tell us about your fleet and we will build a custom mobile detailing program with transparent per-vehicle pricing. Serving all of Northern New Jersey."
+    },
+    "faqs": [
+      {
+        "answer": "We scale crew size and equipment to your fleet. Smaller fleets are often completed in a single visit, while larger fleets are handled in staged rotations so a portion of your vehicles is always ready for service.",
+        "question": "How many vehicles can you detail in one visit?"
+      },
+      {
+        "answer": "Yes. We use wrap-safe, pH-balanced products and hand-washing methods that protect vinyl wraps, decals, and lettering while still removing road grime and contaminants.",
+        "question": "Can you detail branded or wrapped vehicles safely?"
+      },
+      {
+        "answer": "Both. Many clients start with a one-time full-fleet detail, then move into weekly, bi-weekly, or monthly maintenance programs with transparent per-vehicle pricing and no long-term lock-in.",
+        "question": "Do you offer recurring contracts or one-time fleet detailing?"
+      },
+      {
+        "answer": "We serve Basking Ridge, Belleville, Bernardsville, Bloomfield, Chatham, Clifton, Englewood Cliffs, Florham Park, Franklin Lakes, Kearny, and surrounding Northern New Jersey communities.",
+        "question": "Which areas do you serve for fleet detailing?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Fleet%20Detailing",
+      "ctaText": "Get a Free Quote",
+      "headline": "Fleet Detailing",
+      "subheadline": "Professional fleet detailing that keeps every vehicle in your Northern New Jersey fleet clean, protected, and company-ready. Scheduled mobile service that works around your routes, not against them."
+    },
+    "phone": "+19739167868",
+    "slots": {
+      "internal_links": "Related services: /services, /services/interior-detailing, /contact. Local fleet detailing pages: /local-services/fleet-detailing-basking-ridge, /local-services/fleet-detailing-belleville, /local-services/fleet-detailing-bernardsville, /local-services/fleet-detailing-bloomfield, /local-services/fleet-detailing-chatham, /local-services/fleet-detailing-clifton."
+    },
+    "excerpt": "Professional fleet detailing that keeps every vehicle in your Northern New Jersey fleet clean, protected, and company-ready. Scheduled mobile service that works",
+    "process": {
+      "steps": [
+        {
+          "title": "Fleet Assessment",
+          "stepNumber": 1,
+          "description": "We audit your fleet size, vehicle types, condition, and usage patterns, then recommend a service scope and frequency that fits your budget and operations."
+        },
+        {
+          "title": "Scheduled Mobile Service",
+          "stepNumber": 2,
+          "description": "Our crew arrives at your location on a fixed schedule, often during off-hours, detailing each vehicle to a documented checklist without disrupting routes."
+        },
+        {
+          "title": "Ongoing Quality Review",
+          "stepNumber": 3,
+          "description": "We track results visit over visit, adjust scope seasonally for road salt and weather, and scale the program as your fleet changes."
+        }
+      ],
+      "headline": "How Our Fleet Detailing Program Works"
+    },
+    "features": [
+      {
+        "title": "Fully Mobile Fleet Service",
+        "description": "Our detailing units come to your lot, garage, or job site anywhere in Northern New Jersey, so vehicles never leave service for cleaning."
+      },
+      {
+        "title": "Uniform Quality Standards",
+        "description": "Documented per-vehicle checklists ensure every sedan, van, and truck in your fleet receives identical, verifiable detailing results."
+      },
+      {
+        "title": "Scalable Recurring Programs",
+        "description": "From five vehicles to fifty, we build weekly, bi-weekly, or monthly fleet detailing schedules that grow with your business."
+      }
+    ],
+    "overview": [
+      "Fleet detailing is the systematic care of multiple business vehicles on a recurring schedule, covering exterior washing, interior sanitation, and paint protection across sedans, SUVs, vans, and light trucks. Daniell's Auto Care brings fully mobile detailing units directly to your lot, depot, or job site throughout Northern New Jersey, eliminating the downtime of shuttling vehicles to a shop.",
+      "Company vehicles face constant exposure: highway grime, road salt, interior wear from drivers and passengers, and brand-damaging dirty appearances. Our fleet detailing programs address all of it with documented checklists, consistent quality standards across every unit, and flexible scheduling during off-hours so your operations never pause.",
+      "Businesses in Basking Ridge, Belleville, Bernardsville, Bloomfield, Chatham, Clifton, Englewood Cliffs, Florham Park, Franklin Lakes, and Kearny rely on our fleet detailing programs to protect vehicle resale value, extend paint and interior life, and present a polished professional image. Every program is scoped to your fleet size, vehicle mix, and service frequency."
+    ],
+    "sections": [
+      {
+        "id": "challenge",
+        "bullets": [
+          "Consistent appearance standards across every vehicle in the fleet",
+          "Mobile service at your lot, depot, or job site",
+          "Off-hours and weekend scheduling to avoid downtime",
+          "Documented checklists for accountability and quality control"
+        ],
+        "eyebrow": "The Fleet Problem",
+        "heading": "Why Fleet Detailing Demands a Dedicated Program",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Fleet vehicles accumulate wear faster than personal cars because they run daily routes, carry passengers or cargo, and rarely get individual attention. Road salt in Northern New Jersey winters, brake dust, bug impact, and interior spills compound quickly, and a single neglected vehicle can drag down the perceived quality of an entire brand.",
+          "Generic one-off car washes cannot solve this. Fleets need repeatable, documented detailing with consistent standards across every unit, scheduled at times that avoid operational disruption. Daniell's Auto Care builds fleet detailing programs around your dispatch calendar, delivering uniform results whether you manage five vehicles or fifty."
+        ]
+      },
+      {
+        "id": "scope",
+        "table": {
+          "rows": [
+            [
+              "Maintenance Wash Program",
+              "Weekly or bi-weekly",
+              "High-visibility customer-facing fleets"
+            ],
+            [
+              "Full Detail Rotation",
+              "Monthly or quarterly",
+              "Mixed fleets with interior wear"
+            ],
+            [
+              "Protection Package",
+              "Annual or one-time",
+              "New units, ceramic coating, and PPF"
+            ]
+          ],
+          "headers": [
+            "Service Tier",
+            "Typical Frequency",
+            "Best For"
+          ]
+        },
+        "bullets": [
+          "Exterior wash, decontamination, and wheel care on every visit",
+          "Interior vacuuming, wipe-downs, and sanitation for driver and passenger areas",
+          "Optional ceramic coating, paint correction, and PPF for long-term protection",
+          "Wrap-safe products and methods for branded or lettered vehicles"
+        ],
+        "eyebrow": "Program Scope",
+        "heading": "What Our Fleet Detailing Programs Include",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Every fleet detailing engagement begins with a vehicle audit: fleet size, vehicle types, current condition, and usage patterns. From there we build a recurring scope that may include exterior hand washing and decontamination, interior vacuuming and sanitation, glass and mirror care, wheel and tire dressing, and periodic paint decontamination or protection upgrades.",
+          "For fleets needing longer-term protection, we layer in ceramic coating, paint correction for aging units, and paint protection film on high-impact areas. Window tinting is available for driver comfort and cargo privacy. All work is performed on-site by trained technicians using professional-grade products safe for commercial wraps, lettering, and livery."
+        ]
+      },
+      {
+        "id": "outcomes",
+        "stats": [
+          {
+            "label": "Mobile service at your location",
+            "value": "100%"
+          },
+          {
+            "label": "Scheduling that avoids fleet downtime",
+            "value": "Off-hours"
+          },
+          {
+            "label": "Uniform standards across the fleet",
+            "value": "Every unit"
+          }
+        ],
+        "eyebrow": "Measurable Value",
+        "heading": "The Business Results of Consistent Fleet Detailing",
+        "layoutHint": "metrics-band",
+        "paragraphs": [
+          "Clean, well-maintained fleets project professionalism at every job site and curb side, and the returns are measurable. Regular detailing removes corrosive contaminants before they etch paint, preserves interior surfaces against premature cracking and staining, and helps vehicles command higher resale or lease-return values at cycle end.",
+          "Clients across Clifton, Florham Park, Franklin Lakes, and Kearny report fewer lease-return deductions, improved driver pride and retention, and stronger brand presentation after starting a recurring fleet detailing program. Because service is mobile, there is no lost productivity: vehicles are detailed where they park, ready for the next route."
+        ]
+      },
+      {
+        "id": "decision",
+        "bullets": [
+          "Per-vehicle pricing with transparent, scalable contract terms",
+          "Dedicated account coordination and scheduling support",
+          "Wrap-safe, commercial-grade products and methods",
+          "Coverage across all verified Northern New Jersey service areas"
+        ],
+        "eyebrow": "Choosing a Partner",
+        "heading": "How to Evaluate a Fleet Detailing Provider",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "Not every detailing company can handle commercial fleets. Look for proven capacity to service multiple vehicles per visit, insurance and commercial documentation, wrap-safe washing methods, and a written scope with per-vehicle checklists. Consistency matters more than a single great result: ask how quality is verified across repeat visits.",
+          "Daniell's Auto Care provides dedicated account coordination, transparent per-vehicle pricing, and flexible contract terms with no long-term lock-in. We currently serve fleets throughout Basking Ridge, Belleville, Bernardsville, Bloomfield, Chatham, and surrounding Northern New Jersey communities, and we scale programs as your fleet grows."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Basking Ridge, NJ",
+      "Belleville, NJ",
+      "Bernardsville, NJ",
+      "Bloomfield, NJ",
+      "Chatham, NJ",
+      "Clifton, NJ",
+      "Englewood Cliffs, NJ",
+      "Florham Park, NJ",
+      "Franklin Lakes, NJ",
+      "Kearny, NJ"
+    ],
+    "featuredImageUrl": "/assets/cpt/services-fleet-detailing.webp",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2,
+    "relatedLinks": [
+      {
+        "label": "Fleet Detailing in Basking Ridge",
+        "href": "/local-services/fleet-detailing-basking-ridge",
+        "kind": "local_service"
+      },
+      {
+        "label": "Fleet Detailing in Belleville",
+        "href": "/local-services/fleet-detailing-belleville",
+        "kind": "local_service"
+      },
+      {
+        "label": "Fleet Detailing in Bernardsville",
+        "href": "/local-services/fleet-detailing-bernardsville",
+        "kind": "local_service"
+      },
+      {
+        "label": "Fleet Detailing in Bloomfield",
+        "href": "/local-services/fleet-detailing-bloomfield",
+        "kind": "local_service"
+      },
+      {
+        "label": "Fleet Detailing in Chatham",
+        "href": "/local-services/fleet-detailing-chatham",
+        "kind": "local_service"
+      },
+      {
+        "label": "Fleet Detailing in Clifton",
+        "href": "/local-services/fleet-detailing-clifton",
+        "kind": "local_service"
+      }
+    ]
+  },
+  "featuredImageUrl": "/assets/cpt/services-fleet-detailing.webp",
+  "seoMetadata": {
+    "h1": "Fleet Detailing",
+    "firstH2": "Explore Fleet Detailing",
+    "schemas": [
+      {
+        "url": "https://wlr-daniell-s-auto-care-bedb38eb.vercel.app/services/fleet-detailing",
+        "name": "Fleet Detailing",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Daniell's Auto Care",
+          "@type": "LocalBusiness",
+          "telephone": "+19739167868"
+        },
+        "description": "Discover fleet detailing with Daniell's Auto Care. Featuring verified standards and dedicated client care in Basking Ridge. Get a quote now.",
+        "serviceType": "fleet detailing"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How many vehicles can you detail in one visit?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We scale crew size and equipment to your fleet. Smaller fleets are often completed in a single visit, while larger fleets are handled in staged rotations so a portion of your vehicles is always ready for service.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can you detail branded or wrapped vehicles safely?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. We use wrap-safe, pH-balanced products and hand-washing methods that protect vinyl wraps, decals, and lettering while still removing road grime and contaminants.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you offer recurring contracts or one-time fleet detailing?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Both. Many clients start with a one-time full-fleet detail, then move into weekly, bi-weekly, or monthly maintenance programs with transparent per-vehicle pricing and no long-term lock-in.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Which areas do you serve for fleet detailing?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We serve Basking Ridge, Belleville, Bernardsville, Bloomfield, Chatham, Clifton, Englewood Cliffs, Florham Park, Franklin Lakes, Kearny, and surrounding Northern New Jersey communities.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-daniell-s-auto-care-bedb38eb.vercel.app",
+        "name": "Daniell's Auto Care",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "telephone": "+19739167868",
+        "description": "Discover fleet detailing with Daniell's Auto Care. Featuring verified standards and dedicated client care in Basking Ridge. Get a quote now."
+      }
+    ],
+    "metaTitle": "Fleet Detailing by Daniell's Auto Care - Solutions |...",
+    "keywordDensity": 3.25,
+    "primaryKeyword": "fleet detailing",
+    "metaDescription": "Discover fleet detailing with Daniell's Auto Care. Featuring verified standards and dedicated client care in Basking Ridge. Get a quote now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-10T00:20:52.342Z"
+}

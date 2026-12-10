@@ -1,0 +1,728 @@
+{
+  "postTypeSlug": "local-services",
+  "routePrefix": "/local-services",
+  "includeParentSlug": true,
+  "generatedAt": "2026-12-10T00:43:05.157Z",
+  "posts": [
+    {
+      "id": "cc5461c5-7f5f-4e80-876f-8f132ac9890b",
+      "title": "Car Detailing in Basking Ridge",
+      "slug": "car-detailing-basking-ridge",
+      "url": "/local-services/car-detailing-basking-ridge",
+      "categorySlug": "car-detailing",
+      "categoryName": "Car Detailing",
+      "tags": [
+        "basking-ridge",
+        "car-detailing"
+      ],
+      "excerpt": "Daniell's Auto Care brings professional mobile detailing, ceramic coating, and paint correction directly to driveways across Basking Ridge.",
+      "featuredImageUrl": "/assets/cpt/services-car-detailing.webp",
+      "updatedAt": "2026-12-10T00:38:12.761Z"
+    },
+    {
+      "id": "0651895f-1fb3-43c6-a125-f94d262a212a",
+      "title": "Car Detailing in Belleville",
+      "slug": "car-detailing-belleville",
+      "url": "/local-services/car-detailing-belleville",
+      "categorySlug": "car-detailing",
+      "categoryName": "Car Detailing",
+      "tags": [
+        "belleville",
+        "car-detailing"
+      ],
+      "excerpt": "Daniell's Auto Care brings professional mobile car detailing directly to your driveway in Belleville.",
+      "featuredImageUrl": "/assets/cpt/services-car-detailing.webp",
+      "updatedAt": "2026-12-10T00:38:04.344Z"
+    },
+    {
+      "id": "f3f14244-2ce6-41ab-88f0-c05f323679c2",
+      "title": "Car Detailing in Bernardsville",
+      "slug": "car-detailing-bernardsville",
+      "url": "/local-services/car-detailing-bernardsville",
+      "categorySlug": "car-detailing",
+      "categoryName": "Car Detailing",
+      "tags": [
+        "bernardsville",
+        "car-detailing"
+      ],
+      "excerpt": "Daniell's Auto Care delivers specialized car detailing in bernardsville in Bernardsville.",
+      "featuredImageUrl": "/assets/cpt/services-car-detailing.webp",
+      "updatedAt": "2026-12-10T00:38:08.316Z"
+    },
+    {
+      "id": "6ea0b281-de22-47ef-84e1-f3bbc87d318a",
+      "title": "Car Detailing in Bloomfield",
+      "slug": "car-detailing-bloomfield",
+      "url": "/local-services/car-detailing-bloomfield",
+      "categorySlug": "car-detailing",
+      "categoryName": "Car Detailing",
+      "tags": [
+        "bloomfield",
+        "car-detailing"
+      ],
+      "excerpt": "Professional mobile car detailing in Bloomfield, delivered right to your driveway. Showroom-level results without leaving home.",
+      "featuredImageUrl": "/assets/cpt/services-car-detailing.webp",
+      "updatedAt": "2026-12-10T00:38:18.688Z"
+    },
+    {
+      "id": "7e33be58-8d18-48bd-aba3-510b06695b02",
+      "title": "Car Detailing in Chatham",
+      "slug": "car-detailing-chatham",
+      "url": "/local-services/car-detailing-chatham",
+      "categorySlug": "car-detailing",
+      "categoryName": "Car Detailing",
+      "tags": [
+        "chatham",
+        "car-detailing"
+      ],
+      "excerpt": "Daniell's Auto Care brings professional mobile car detailing in Chatham straight to your driveway.",
+      "featuredImageUrl": "/assets/cpt/services-car-detailing.webp",
+      "updatedAt": "2026-12-10T00:38:23.170Z"
+    },
+    {
+      "id": "eeb34185-d444-4ec1-a149-7288b58030c1",
+      "title": "Car Detailing in Clifton",
+      "slug": "car-detailing-clifton",
+      "url": "/local-services/car-detailing-clifton",
+      "categorySlug": "car-detailing",
+      "categoryName": "Car Detailing",
+      "tags": [
+        "clifton",
+        "car-detailing"
+      ],
+      "excerpt": "Daniell's Auto Care delivers specialized car detailing in clifton in Clifton.",
+      "featuredImageUrl": "/assets/cpt/services-car-detailing.webp",
+      "updatedAt": "2026-12-10T00:38:24.811Z"
+    },
+    {
+      "id": "f9ddcafc-4c1a-45d0-a871-e54bb77fc912",
+      "title": "Ceramic Coating in Basking Ridge",
+      "slug": "ceramic-coating-basking-ridge",
+      "url": "/local-services/ceramic-coating-basking-ridge",
+      "categorySlug": "ceramic-coating",
+      "categoryName": "Ceramic Coating",
+      "tags": [
+        "basking-ridge",
+        "ceramic-coating"
+      ],
+      "excerpt": "Daniell's Auto Care brings professional ceramic coating directly to your driveway in Basking Ridge.",
+      "featuredImageUrl": "/assets/cpt/services-ceramic-coating.webp",
+      "updatedAt": "2026-12-10T00:38:32.709Z"
+    },
+    {
+      "id": "4a83eb14-7d2c-495e-b144-3fed24d4fb8b",
+      "title": "Ceramic Coating in Belleville",
+      "slug": "ceramic-coating-belleville",
+      "url": "/local-services/ceramic-coating-belleville",
+      "categorySlug": "ceramic-coating",
+      "categoryName": "Ceramic Coating",
+      "tags": [
+        "belleville",
+        "ceramic-coating"
+      ],
+      "excerpt": "Professional mobile ceramic coating delivered to your driveway in Belleville.",
+      "featuredImageUrl": "/assets/cpt/services-ceramic-coating.webp",
+      "updatedAt": "2026-12-10T00:38:47.516Z"
+    },
+    {
+      "id": "ea9a32e0-74f2-4872-916d-bb5d98a41c3f",
+      "title": "Ceramic Coating in Bernardsville",
+      "slug": "ceramic-coating-bernardsville",
+      "url": "/local-services/ceramic-coating-bernardsville",
+      "categorySlug": "ceramic-coating",
+      "categoryName": "Ceramic Coating",
+      "tags": [
+        "bernardsville",
+        "ceramic-coating"
+      ],
+      "excerpt": "Daniell's Auto Care brings showroom-grade ceramic coating directly to Bernardsville driveways.",
+      "featuredImageUrl": "/assets/cpt/services-ceramic-coating.webp",
+      "updatedAt": "2026-12-10T00:38:46.690Z"
+    },
+    {
+      "id": "985bc205-238e-4766-972f-bd22742be301",
+      "title": "Ceramic Coating in Bloomfield",
+      "slug": "ceramic-coating-bloomfield",
+      "url": "/local-services/ceramic-coating-bloomfield",
+      "categorySlug": "ceramic-coating",
+      "categoryName": "Ceramic Coating",
+      "tags": [
+        "bloomfield",
+        "ceramic-coating"
+      ],
+      "excerpt": "Professional ceramic coating delivered to your driveway in Bloomfield.",
+      "featuredImageUrl": "/assets/cpt/services-ceramic-coating.webp",
+      "updatedAt": "2026-12-10T00:38:56.384Z"
+    },
+    {
+      "id": "a0cfbb15-666d-4ac8-84f9-2654e0ee7dbe",
+      "title": "Ceramic Coating in Chatham",
+      "slug": "ceramic-coating-chatham",
+      "url": "/local-services/ceramic-coating-chatham",
+      "categorySlug": "ceramic-coating",
+      "categoryName": "Ceramic Coating",
+      "tags": [
+        "chatham",
+        "ceramic-coating"
+      ],
+      "excerpt": "Professional ceramic coating in Chatham delivered by Daniell's Auto Care.",
+      "featuredImageUrl": "/assets/cpt/services-ceramic-coating.webp",
+      "updatedAt": "2026-12-10T00:38:55.624Z"
+    },
+    {
+      "id": "646acc3e-8088-4f10-a28b-15dd8c4c89f4",
+      "title": "Ceramic Coating in Clifton",
+      "slug": "ceramic-coating-clifton",
+      "url": "/local-services/ceramic-coating-clifton",
+      "categorySlug": "ceramic-coating",
+      "categoryName": "Ceramic Coating",
+      "tags": [
+        "clifton",
+        "ceramic-coating"
+      ],
+      "excerpt": "Daniell's Auto Care brings professional-grade ceramic coating directly to Clifton driveways and workplaces.",
+      "featuredImageUrl": "/assets/cpt/services-ceramic-coating.webp",
+      "updatedAt": "2026-12-10T00:39:03.147Z"
+    },
+    {
+      "id": "2306185f-49ce-4059-ac68-ade05075713a",
+      "title": "Exterior Detailing in Basking Ridge",
+      "slug": "exterior-detailing-basking-ridge",
+      "url": "/local-services/exterior-detailing-basking-ridge",
+      "categorySlug": "exterior-detailing",
+      "categoryName": "Exterior Detailing",
+      "tags": [
+        "basking-ridge",
+        "exterior-detailing"
+      ],
+      "excerpt": "Daniell's Auto Care brings professional exterior detailing in Basking Ridge directly to your driveway.",
+      "featuredImageUrl": "/assets/cpt/services-exterior-detailing.webp",
+      "updatedAt": "2026-12-10T00:39:12.084Z"
+    },
+    {
+      "id": "dd694a61-16fc-4dc7-9b6a-5bc1b94ae9f7",
+      "title": "Exterior Detailing in Belleville",
+      "slug": "exterior-detailing-belleville",
+      "url": "/local-services/exterior-detailing-belleville",
+      "categorySlug": "exterior-detailing",
+      "categoryName": "Exterior Detailing",
+      "tags": [
+        "belleville",
+        "exterior-detailing"
+      ],
+      "excerpt": "Daniell's Auto Care brings professional exterior detailing directly to Belleville driveways and workplaces.",
+      "featuredImageUrl": "/assets/cpt/services-exterior-detailing.webp",
+      "updatedAt": "2026-12-10T00:39:10.669Z"
+    },
+    {
+      "id": "1eabbd86-6a29-4c33-9e90-f6d03bf3500c",
+      "title": "Exterior Detailing in Bernardsville",
+      "slug": "exterior-detailing-bernardsville",
+      "url": "/local-services/exterior-detailing-bernardsville",
+      "categorySlug": "exterior-detailing",
+      "categoryName": "Exterior Detailing",
+      "tags": [
+        "bernardsville",
+        "exterior-detailing"
+      ],
+      "excerpt": "Daniell's Auto Care brings professional exterior detailing in Bernardsville directly to your driveway.",
+      "featuredImageUrl": "/assets/cpt/services-exterior-detailing.webp",
+      "updatedAt": "2026-12-10T00:39:17.654Z"
+    },
+    {
+      "id": "d0c20df7-6b52-409d-a6d0-cb0959ba64dd",
+      "title": "Exterior Detailing in Bloomfield",
+      "slug": "exterior-detailing-bloomfield",
+      "url": "/local-services/exterior-detailing-bloomfield",
+      "categorySlug": "exterior-detailing",
+      "categoryName": "Exterior Detailing",
+      "tags": [
+        "bloomfield",
+        "exterior-detailing"
+      ],
+      "excerpt": "Professional exterior detailing in Bloomfield, delivered to your driveway.",
+      "featuredImageUrl": "/assets/cpt/services-exterior-detailing.webp",
+      "updatedAt": "2026-12-10T00:39:34.072Z"
+    },
+    {
+      "id": "40fca7cc-5f4a-403e-b548-6659e7ba816d",
+      "title": "Exterior Detailing in Chatham",
+      "slug": "exterior-detailing-chatham",
+      "url": "/local-services/exterior-detailing-chatham",
+      "categorySlug": "exterior-detailing",
+      "categoryName": "Exterior Detailing",
+      "tags": [
+        "chatham",
+        "exterior-detailing"
+      ],
+      "excerpt": "Daniell's Auto Care brings professional exterior detailing in Chatham directly to your driveway.",
+      "featuredImageUrl": "/assets/cpt/services-exterior-detailing.webp",
+      "updatedAt": "2026-12-10T00:39:23.869Z"
+    },
+    {
+      "id": "9cfede10-d8f3-438d-a133-36bf54cafcec",
+      "title": "Exterior Detailing in Clifton",
+      "slug": "exterior-detailing-clifton",
+      "url": "/local-services/exterior-detailing-clifton",
+      "categorySlug": "exterior-detailing",
+      "categoryName": "Exterior Detailing",
+      "tags": [
+        "clifton",
+        "exterior-detailing"
+      ],
+      "excerpt": "Professional mobile exterior detailing brought directly to your Clifton driveway.",
+      "featuredImageUrl": "/assets/cpt/services-exterior-detailing.webp",
+      "updatedAt": "2026-12-10T00:39:40.380Z"
+    },
+    {
+      "id": "cebdc981-e8ac-42cd-9540-60ec78ebf469",
+      "title": "Fleet Detailing in Basking Ridge",
+      "slug": "fleet-detailing-basking-ridge",
+      "url": "/local-services/fleet-detailing-basking-ridge",
+      "categorySlug": "fleet-detailing",
+      "categoryName": "Fleet Detailing",
+      "tags": [
+        "basking-ridge",
+        "fleet-detailing"
+      ],
+      "excerpt": "Professional fleet detailing in Basking Ridge that keeps every vehicle in your fleet looking sharp and protected.",
+      "featuredImageUrl": "/assets/cpt/services-fleet-detailing.webp",
+      "updatedAt": "2026-12-10T00:39:33.785Z"
+    },
+    {
+      "id": "e13af69a-86b2-4c3d-b949-d5189f02e3ec",
+      "title": "Fleet Detailing in Belleville",
+      "slug": "fleet-detailing-belleville",
+      "url": "/local-services/fleet-detailing-belleville",
+      "categorySlug": "fleet-detailing",
+      "categoryName": "Fleet Detailing",
+      "tags": [
+        "belleville",
+        "fleet-detailing"
+      ],
+      "excerpt": "Professional fleet detailing that keeps every vehicle in your Belleville operation looking sharp and protected.",
+      "featuredImageUrl": "/assets/cpt/services-fleet-detailing.webp",
+      "updatedAt": "2026-12-10T00:39:44.355Z"
+    },
+    {
+      "id": "7f8eb594-a4a3-4123-86af-c7a3688ad220",
+      "title": "Fleet Detailing in Bernardsville",
+      "slug": "fleet-detailing-bernardsville",
+      "url": "/local-services/fleet-detailing-bernardsville",
+      "categorySlug": "fleet-detailing",
+      "categoryName": "Fleet Detailing",
+      "tags": [
+        "bernardsville",
+        "fleet-detailing"
+      ],
+      "excerpt": "Professional fleet detailing that keeps every vehicle in your Bernardsville operation looking sharp and protected.",
+      "featuredImageUrl": "/assets/cpt/services-fleet-detailing.webp",
+      "updatedAt": "2026-12-10T00:39:44.960Z"
+    },
+    {
+      "id": "70fa135f-eb5a-48a9-85ad-f2d4e4307f01",
+      "title": "Fleet Detailing in Bloomfield",
+      "slug": "fleet-detailing-bloomfield",
+      "url": "/local-services/fleet-detailing-bloomfield",
+      "categorySlug": "fleet-detailing",
+      "categoryName": "Fleet Detailing",
+      "tags": [
+        "bloomfield",
+        "fleet-detailing"
+      ],
+      "excerpt": "Professional mobile fleet detailing that comes to your Bloomfield lot, on your schedule. Keep every vehicle in your fleet clean, protected, and company-ready.",
+      "featuredImageUrl": "/assets/cpt/services-fleet-detailing.webp",
+      "updatedAt": "2026-12-10T00:39:57.122Z"
+    },
+    {
+      "id": "4612f4f9-b9ab-4991-88a9-34e5475ffcca",
+      "title": "Fleet Detailing in Chatham",
+      "slug": "fleet-detailing-chatham",
+      "url": "/local-services/fleet-detailing-chatham",
+      "categorySlug": "fleet-detailing",
+      "categoryName": "Fleet Detailing",
+      "tags": [
+        "chatham",
+        "fleet-detailing"
+      ],
+      "excerpt": "Daniell's Auto Care brings professional fleet detailing directly to Chatham businesses. Keep every vehicle in your fleet spotless without leaving your lot.",
+      "featuredImageUrl": "/assets/cpt/services-fleet-detailing.webp",
+      "updatedAt": "2026-12-10T00:39:46.482Z"
+    },
+    {
+      "id": "833149c6-27f8-42fd-9ac0-acda98330069",
+      "title": "Fleet Detailing in Clifton",
+      "slug": "fleet-detailing-clifton",
+      "url": "/local-services/fleet-detailing-clifton",
+      "categorySlug": "fleet-detailing",
+      "categoryName": "Fleet Detailing",
+      "tags": [
+        "clifton",
+        "fleet-detailing"
+      ],
+      "excerpt": "Professional fleet detailing in Clifton delivered on your schedule, at your lot.",
+      "featuredImageUrl": "/assets/cpt/services-fleet-detailing.webp",
+      "updatedAt": "2026-12-10T00:39:54.426Z"
+    },
+    {
+      "id": "d66b0f10-56c6-4afe-b8fb-9cb35445e209",
+      "title": "Interior Detailing in Basking Ridge",
+      "slug": "interior-detailing-basking-ridge",
+      "url": "/local-services/interior-detailing-basking-ridge",
+      "categorySlug": "interior-detailing",
+      "categoryName": "Interior Detailing",
+      "tags": [
+        "basking-ridge",
+        "interior-detailing"
+      ],
+      "excerpt": "Daniell's Auto Care delivers specialized interior detailing in basking ridge in Basking Ridge.",
+      "featuredImageUrl": "/assets/cpt/services-interior-detailing.webp",
+      "updatedAt": "2026-12-10T00:39:58.872Z"
+    },
+    {
+      "id": "f16e6a60-7ffe-45f8-9a45-66d23f7d427f",
+      "title": "Interior Detailing in Belleville",
+      "slug": "interior-detailing-belleville",
+      "url": "/local-services/interior-detailing-belleville",
+      "categorySlug": "interior-detailing",
+      "categoryName": "Interior Detailing",
+      "tags": [
+        "belleville",
+        "interior-detailing"
+      ],
+      "excerpt": "Daniell's Auto Care brings professional interior detailing in Belleville straight to your driveway. Spotless cabins, refreshed surfaces, and zero hassle.",
+      "featuredImageUrl": "/assets/cpt/services-interior-detailing.webp",
+      "updatedAt": "2026-12-10T00:40:02.728Z"
+    },
+    {
+      "id": "74e16ef7-a68f-4724-b6dc-90062e8da6f4",
+      "title": "Interior Detailing in Bernardsville",
+      "slug": "interior-detailing-bernardsville",
+      "url": "/local-services/interior-detailing-bernardsville",
+      "categorySlug": "interior-detailing",
+      "categoryName": "Interior Detailing",
+      "tags": [
+        "bernardsville",
+        "interior-detailing"
+      ],
+      "excerpt": "Daniell's Auto Care brings professional interior detailing directly to your driveway in Bernardsville.",
+      "featuredImageUrl": "/assets/cpt/services-interior-detailing.webp",
+      "updatedAt": "2026-12-10T00:40:18.880Z"
+    },
+    {
+      "id": "23ecf94c-c4d2-45be-87cd-9ec329dd13b1",
+      "title": "Interior Detailing in Bloomfield",
+      "slug": "interior-detailing-bloomfield",
+      "url": "/local-services/interior-detailing-bloomfield",
+      "categorySlug": "interior-detailing",
+      "categoryName": "Interior Detailing",
+      "tags": [
+        "bloomfield",
+        "interior-detailing"
+      ],
+      "excerpt": "Daniell's Auto Care brings professional interior detailing in Bloomfield straight to your driveway.",
+      "featuredImageUrl": "/assets/cpt/services-interior-detailing.webp",
+      "updatedAt": "2026-12-10T00:40:08.551Z"
+    },
+    {
+      "id": "24bae152-6816-4f20-8cb2-e7772ba02cd3",
+      "title": "Interior Detailing in Chatham",
+      "slug": "interior-detailing-chatham",
+      "url": "/local-services/interior-detailing-chatham",
+      "categorySlug": "interior-detailing",
+      "categoryName": "Interior Detailing",
+      "tags": [
+        "chatham",
+        "interior-detailing"
+      ],
+      "excerpt": "Daniell's Auto Care brings professional interior detailing in Chatham directly to your driveway.",
+      "featuredImageUrl": "/assets/cpt/services-interior-detailing.webp",
+      "updatedAt": "2026-12-10T00:40:24.821Z"
+    },
+    {
+      "id": "f08dae1c-0965-47b3-9f35-72f66c4cfea5",
+      "title": "Interior Detailing in Clifton",
+      "slug": "interior-detailing-clifton",
+      "url": "/local-services/interior-detailing-clifton",
+      "categorySlug": "interior-detailing",
+      "categoryName": "Interior Detailing",
+      "tags": [
+        "clifton",
+        "interior-detailing"
+      ],
+      "excerpt": "Daniell's Auto Care brings professional interior detailing in Clifton directly to your driveway.",
+      "featuredImageUrl": "/assets/cpt/services-interior-detailing.webp",
+      "updatedAt": "2026-12-10T00:40:22.154Z"
+    },
+    {
+      "id": "e35b5810-b17e-4b84-ab06-487a2323bff0",
+      "title": "Paint Correction in Basking Ridge",
+      "slug": "paint-correction-basking-ridge",
+      "url": "/local-services/paint-correction-basking-ridge",
+      "categorySlug": "paint-correction",
+      "categoryName": "Paint Correction",
+      "tags": [
+        "basking-ridge",
+        "paint-correction"
+      ],
+      "excerpt": "Daniell's Auto Care brings professional mobile paint correction directly to your driveway in Basking Ridge.",
+      "featuredImageUrl": "/assets/cpt/services-paint-correction.webp",
+      "updatedAt": "2026-12-10T00:40:37.649Z"
+    },
+    {
+      "id": "d006712f-3e65-4ea6-8786-037a9368fa92",
+      "title": "Paint Correction in Belleville",
+      "slug": "paint-correction-belleville",
+      "url": "/local-services/paint-correction-belleville",
+      "categorySlug": "paint-correction",
+      "categoryName": "Paint Correction",
+      "tags": [
+        "belleville",
+        "paint-correction"
+      ],
+      "excerpt": "Professional mobile paint correction that removes swirl marks, scratches, and oxidation right in your Belleville driveway.",
+      "featuredImageUrl": "/assets/cpt/services-paint-correction.webp",
+      "updatedAt": "2026-12-10T00:40:44.052Z"
+    },
+    {
+      "id": "66fb87f4-1d9b-4fa3-8072-8ac668999f6f",
+      "title": "Paint Correction in Bernardsville",
+      "slug": "paint-correction-bernardsville",
+      "url": "/local-services/paint-correction-bernardsville",
+      "categorySlug": "paint-correction",
+      "categoryName": "Paint Correction",
+      "tags": [
+        "bernardsville",
+        "paint-correction"
+      ],
+      "excerpt": "Daniell's Auto Care brings professional paint correction directly to your driveway in Bernardsville.",
+      "featuredImageUrl": "/assets/cpt/services-paint-correction.webp",
+      "updatedAt": "2026-12-10T00:40:38.332Z"
+    },
+    {
+      "id": "4a00a687-7046-40e7-b438-79f5a6f44b3f",
+      "title": "Paint Correction in Bloomfield",
+      "slug": "paint-correction-bloomfield",
+      "url": "/local-services/paint-correction-bloomfield",
+      "categorySlug": "paint-correction",
+      "categoryName": "Paint Correction",
+      "tags": [
+        "bloomfield",
+        "paint-correction"
+      ],
+      "excerpt": "Daniell's Auto Care delivers specialized paint correction in bloomfield in Bloomfield.",
+      "featuredImageUrl": "/assets/cpt/services-paint-correction.webp",
+      "updatedAt": "2026-12-10T00:40:51.637Z"
+    },
+    {
+      "id": "a4d7e35d-0efd-4b81-b289-ebae54bf2d26",
+      "title": "Paint Correction in Chatham",
+      "slug": "paint-correction-chatham",
+      "url": "/local-services/paint-correction-chatham",
+      "categorySlug": "paint-correction",
+      "categoryName": "Paint Correction",
+      "tags": [
+        "chatham",
+        "paint-correction"
+      ],
+      "excerpt": "Swirl marks, oxidation, and wash-induced scratches don't stand a chance.",
+      "featuredImageUrl": "/assets/cpt/services-paint-correction.webp",
+      "updatedAt": "2026-12-10T00:40:48.158Z"
+    },
+    {
+      "id": "20aa78a8-f34e-46be-b31b-dcada60c8716",
+      "title": "Paint Correction in Clifton",
+      "slug": "paint-correction-clifton",
+      "url": "/local-services/paint-correction-clifton",
+      "categorySlug": "paint-correction",
+      "categoryName": "Paint Correction",
+      "tags": [
+        "clifton",
+        "paint-correction"
+      ],
+      "excerpt": "Swirl marks, scratches, and oxidation don't stand a chance. Daniell's Auto Care brings professional paint correction directly to Clifton driveways.",
+      "featuredImageUrl": "/assets/cpt/services-paint-correction.webp",
+      "updatedAt": "2026-12-10T00:40:55.099Z"
+    },
+    {
+      "id": "760c02da-5616-4688-9ac4-de0c015a88d2",
+      "title": "Paint Protection Film in Basking Ridge",
+      "slug": "paint-protection-film-basking-ridge",
+      "url": "/local-services/paint-protection-film-basking-ridge",
+      "categorySlug": "paint-protection-film",
+      "categoryName": "Paint Protection Film",
+      "tags": [
+        "basking-ridge",
+        "paint-protection-film"
+      ],
+      "excerpt": "Daniell's Auto Care brings professional paint protection film directly to Basking Ridge driveways and workplaces.",
+      "featuredImageUrl": "/assets/cpt/services-paint-protection-film.webp",
+      "updatedAt": "2026-12-10T00:41:00.589Z"
+    },
+    {
+      "id": "80c8b5e0-d72b-4117-b7be-8b4385748150",
+      "title": "Paint Protection Film in Belleville",
+      "slug": "paint-protection-film-belleville",
+      "url": "/local-services/paint-protection-film-belleville",
+      "categorySlug": "paint-protection-film",
+      "categoryName": "Paint Protection Film",
+      "tags": [
+        "belleville",
+        "paint-protection-film"
+      ],
+      "excerpt": "Daniell's Auto Care brings professional paint protection film installation directly to Belleville driveways and workplaces.",
+      "featuredImageUrl": "/assets/cpt/services-paint-protection-film.webp",
+      "updatedAt": "2026-12-10T00:41:08.192Z"
+    },
+    {
+      "id": "48b635dc-c8d8-4562-902f-7c64b08e5f6e",
+      "title": "Paint Protection Film in Bernardsville",
+      "slug": "paint-protection-film-bernardsville",
+      "url": "/local-services/paint-protection-film-bernardsville",
+      "categorySlug": "paint-protection-film",
+      "categoryName": "Paint Protection Film",
+      "tags": [
+        "bernardsville",
+        "paint-protection-film"
+      ],
+      "excerpt": "Daniell's Auto Care installs premium paint protection film that shields Bernardsville vehicles from rock chips, road salt, and swirl marks.",
+      "featuredImageUrl": "/assets/cpt/services-paint-protection-film.webp",
+      "updatedAt": "2026-12-10T00:41:05.489Z"
+    },
+    {
+      "id": "66ece109-87a1-451d-a6df-a091b44fbd4d",
+      "title": "Paint Protection Film in Bloomfield",
+      "slug": "paint-protection-film-bloomfield",
+      "url": "/local-services/paint-protection-film-bloomfield",
+      "categorySlug": "paint-protection-film",
+      "categoryName": "Paint Protection Film",
+      "tags": [
+        "bloomfield",
+        "paint-protection-film"
+      ],
+      "excerpt": "Daniell's Auto Care delivers specialized paint protection film in bloomfield in Bloomfield.",
+      "featuredImageUrl": "/assets/cpt/services-paint-protection-film.webp",
+      "updatedAt": "2026-12-10T00:41:13.473Z"
+    },
+    {
+      "id": "499f2554-2118-4f57-bb57-c3f5c97f88b4",
+      "title": "Paint Protection Film in Chatham",
+      "slug": "paint-protection-film-chatham",
+      "url": "/local-services/paint-protection-film-chatham",
+      "categorySlug": "paint-protection-film",
+      "categoryName": "Paint Protection Film",
+      "tags": [
+        "chatham",
+        "paint-protection-film"
+      ],
+      "excerpt": "Daniell's Auto Care brings professional paint protection film installation directly to Chatham driveways and workplaces.",
+      "featuredImageUrl": "/assets/cpt/services-paint-protection-film.webp",
+      "updatedAt": "2026-12-10T00:41:16.115Z"
+    },
+    {
+      "id": "df5866bf-23ea-4a56-92b3-dada07539f03",
+      "title": "Paint Protection Film in Clifton",
+      "slug": "paint-protection-film-clifton",
+      "url": "/local-services/paint-protection-film-clifton",
+      "categorySlug": "paint-protection-film",
+      "categoryName": "Paint Protection Film",
+      "tags": [
+        "clifton",
+        "paint-protection-film"
+      ],
+      "excerpt": "Daniell's Auto Care brings professional paint protection film directly to Clifton drivers.",
+      "featuredImageUrl": "/assets/cpt/services-paint-protection-film.webp",
+      "updatedAt": "2026-12-10T00:41:18.957Z"
+    },
+    {
+      "id": "7b4d155f-cee8-4865-abbb-77b0f1110efd",
+      "title": "Window Tinting in Basking Ridge",
+      "slug": "window-tinting-basking-ridge",
+      "url": "/local-services/window-tinting-basking-ridge",
+      "categorySlug": "window-tinting",
+      "categoryName": "Window Tinting",
+      "tags": [
+        "basking-ridge",
+        "window-tinting"
+      ],
+      "excerpt": "Professional window tinting delivered right in Basking Ridge.",
+      "featuredImageUrl": "/assets/cpt/services-window-tinting.webp",
+      "updatedAt": "2026-12-10T00:41:25.548Z"
+    },
+    {
+      "id": "0e5ce470-d59a-4312-b22d-165a2e3b7fb9",
+      "title": "Window Tinting in Belleville",
+      "slug": "window-tinting-belleville",
+      "url": "/local-services/window-tinting-belleville",
+      "categorySlug": "window-tinting",
+      "categoryName": "Window Tinting",
+      "tags": [
+        "belleville",
+        "window-tinting"
+      ],
+      "excerpt": "Professional window tinting in Belleville delivered with precision film installation and lasting UV protection.",
+      "featuredImageUrl": "/assets/cpt/services-window-tinting.webp",
+      "updatedAt": "2026-12-10T00:41:27.836Z"
+    },
+    {
+      "id": "203172aa-09f9-4ac6-bd04-5c3b3f6a747f",
+      "title": "Window Tinting in Bernardsville",
+      "slug": "window-tinting-bernardsville",
+      "url": "/local-services/window-tinting-bernardsville",
+      "categorySlug": "window-tinting",
+      "categoryName": "Window Tinting",
+      "tags": [
+        "bernardsville",
+        "window-tinting"
+      ],
+      "excerpt": "Professional window tinting delivered with precision by Daniell's Auto Care. Protect your interior, cut glare, and upgrade your drive across Bernardsville.",
+      "featuredImageUrl": "/assets/cpt/services-window-tinting.webp",
+      "updatedAt": "2026-12-10T00:41:39.974Z"
+    },
+    {
+      "id": "e15a7fef-ed8a-4d09-b5d2-a4bf3b1958fb",
+      "title": "Window Tinting in Bloomfield",
+      "slug": "window-tinting-bloomfield",
+      "url": "/local-services/window-tinting-bloomfield",
+      "categorySlug": "window-tinting",
+      "categoryName": "Window Tinting",
+      "tags": [
+        "bloomfield",
+        "window-tinting"
+      ],
+      "excerpt": "Precision window tinting delivered with showroom-level care. Daniell's Auto Care brings professional film installation and mobile detailing expertise.",
+      "featuredImageUrl": "/assets/cpt/services-window-tinting.webp",
+      "updatedAt": "2026-12-10T00:41:35.617Z"
+    },
+    {
+      "id": "bd95d83c-7745-493d-9574-f3b8c9670ddd",
+      "title": "Window Tinting in Chatham",
+      "slug": "window-tinting-chatham",
+      "url": "/local-services/window-tinting-chatham",
+      "categorySlug": "window-tinting",
+      "categoryName": "Window Tinting",
+      "tags": [
+        "chatham",
+        "window-tinting"
+      ],
+      "excerpt": "Professional window tinting in Chatham delivered with precision film installation and lasting UV protection.",
+      "featuredImageUrl": "/assets/cpt/services-window-tinting.webp",
+      "updatedAt": "2026-12-10T00:41:39.281Z"
+    },
+    {
+      "id": "f36a9c5a-a085-48ce-b161-d653fd9868dd",
+      "title": "Window Tinting in Clifton",
+      "slug": "window-tinting-clifton",
+      "url": "/local-services/window-tinting-clifton",
+      "categorySlug": "window-tinting",
+      "categoryName": "Window Tinting",
+      "tags": [
+        "clifton",
+        "window-tinting"
+      ],
+      "excerpt": "Professional window tinting in Clifton delivered with precision film installation and NJ-compliant shade options.",
+      "featuredImageUrl": "/assets/cpt/services-window-tinting.webp",
+      "updatedAt": "2026-12-10T00:41:53.537Z"
+    }
+  ]
+}

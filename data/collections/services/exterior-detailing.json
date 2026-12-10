@@ -1,0 +1,314 @@
+{
+  "id": "db4643b4-0e6a-444b-87bf-8396d1e4aa34",
+  "title": "Exterior Detailing",
+  "slug": "exterior-detailing",
+  "primaryKeyword": "exterior detailing",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Get a Free Exterior Detailing Quote",
+      "buttonLink": "/contact?service=Exterior%20Detailing",
+      "buttonText": "Get a Free Quote",
+      "description": "Serving Basking Ridge, Belleville, Bernardsville, Bloomfield, Chatham, Clifton, Englewood Cliffs, Florham Park, Franklin Lakes, Kearny, and nearby towns. Contact Daniell's Auto Care today and restore your vehicle's shine."
+    },
+    "faqs": [
+      {
+        "answer": "Most exterior detailing appointments take between two and four hours depending on vehicle size and paint condition. Vehicles with heavy contamination or added polishing and protection may take longer, and we confirm timing when you request your quote.",
+        "question": "How long does exterior detailing take?"
+      },
+      {
+        "answer": "No. Our mobile detailing units carry their own water and power, so we can service your vehicle at your home or workplace anywhere in our Northern New Jersey service areas.",
+        "question": "Do you need my water and electricity?"
+      },
+      {
+        "answer": "A car wash removes loose dirt. Exterior detailing chemically and mechanically removes bonded contaminants, polishes the paint to restore gloss, and applies protective layers that keep the finish looking better for months.",
+        "question": "What is the difference between exterior detailing and a car wash?"
+      },
+      {
+        "answer": "Most vehicles benefit from exterior detailing two to four times per year. In New Jersey, a spring service to remove winter salt residue and a fall service before the cold season are the most valuable appointments.",
+        "question": "How often should I schedule exterior detailing?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Exterior%20Detailing",
+      "ctaText": "Get a Free Quote",
+      "headline": "Exterior Detailing",
+      "subheadline": "Professional exterior detailing that restores gloss, removes embedded grime, and protects your paint. We bring the full service to your driveway across Northern New Jersey."
+    },
+    "phone": "+19739167868",
+    "slots": {
+      "internalLinks": "/services, /contact, /services/fleet-detailing, /local-services/exterior-detailing-basking-ridge, /local-services/exterior-detailing-belleville, /local-services/exterior-detailing-bernardsville, /local-services/exterior-detailing-bloomfield, /local-services/exterior-detailing-chatham, /local-services/exterior-detailing-clifton"
+    },
+    "excerpt": "Professional exterior detailing that restores gloss, removes embedded grime, and protects your paint. We bring the full service to your driveway across Northern",
+    "process": {
+      "steps": [
+        {
+          "title": "Request a Free Quote",
+          "stepNumber": 1,
+          "description": "Tell us your vehicle, location, and condition. We provide a transparent quote and schedule a time that works for you."
+        },
+        {
+          "title": "We Detail On-Site",
+          "stepNumber": 2,
+          "description": "Our mobile team arrives fully equipped and performs the full exterior detailing process: pre-wash, decontamination, polishing, and protection."
+        },
+        {
+          "title": "Walk-Around and Care Plan",
+          "stepNumber": 3,
+          "description": "We review the finished results with you and recommend a maintenance schedule to keep your paint protected year-round."
+        }
+      ],
+      "headline": "How Our Exterior Detailing Works"
+    },
+    "features": [
+      {
+        "title": "Fully Mobile Detailing",
+        "description": "We bring professional equipment, deionized water, and power to your driveway or office, so your vehicle never leaves the property."
+      },
+      {
+        "title": "Paint-Safe Process",
+        "description": "Foam pre-wash, two-bucket washing, and clay decontamination prevent the swirl marks that brush washes leave behind."
+      },
+      {
+        "title": "Lasting Protection",
+        "description": "Optional sealants and ceramic coatings deliver months of hydrophobic defense against UV rays, road salt, and grime."
+      }
+    ],
+    "overview": [
+      "Exterior detailing at Daniell's Auto Care goes far beyond a quick car wash. Our mobile teams arrive fully equipped with deionized water systems, pH-neutral soaps, clay bar treatments, and dual-action polishers to safely strip away road film, brake dust, tar, and oxidation that ordinary washing leaves behind. Every service is performed at your home or office in Basking Ridge, Belleville, Bernardsville, Bloomfield, Chatham, Clifton, Englewood Cliffs, Florham Park, Franklin Lakes, Kearny, and surrounding communities.",
+      "The scope of each exterior detailing appointment is tailored to your vehicle's condition. Heavily contaminated paint receives a two-bucket hand wash, chemical decontamination, and clay bar treatment before machine polishing restores depth and clarity. Trim, wheels, tires, and glass are finished with dedicated products, and optional sealants or ceramic coatings lock in the results for months of protection against New Jersey weather, road salt, and UV exposure.",
+      "Clients choose Daniell's Auto Care because we document our process, use verified professional-grade products, and stand behind every vehicle we touch. Whether you need a seasonal refresh before winter or a show-car finish before a sale or event, our exterior detailing delivers measurable outcomes: sharper gloss, smoother paint, and protection that lasts."
+    ],
+    "sections": [
+      {
+        "id": "challenge",
+        "stats": [
+          {
+            "label": "Safe hand wash method on every job",
+            "value": "2-Bucket"
+          },
+          {
+            "label": "Typical sealant protection window",
+            "value": "6-12 mo"
+          }
+        ],
+        "bullets": [
+          "Removes bonded contamination a car wash cannot touch",
+          "Stops swirl marks and oxidation from progressing",
+          "Extends the life of your clear coat and trim",
+          "Creates a clean base for ceramic coating or PPF"
+        ],
+        "eyebrow": "The Baseline Problem",
+        "heading": "Why Exterior Detailing Matters for Your Paint",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Northern New Jersey driving is hard on paint. Highway film, winter road salt, pollen, bird droppings, and UV exposure gradually bond to clear coat and etch into the surface. A tunnel wash with recycled brushes only spreads this contamination around, leaving swirl marks and a dull, rough finish that worsens every month it goes untreated.",
+          "Professional exterior detailing interrupts that cycle. By chemically dissolving bonded contaminants, mechanically removing what remains with clay, and polishing away light defects, we reset the paint surface to a clean, smooth baseline. From there, a sealant or ceramic layer defends the finish, making future washes faster and reducing the risk of permanent etching."
+        ]
+      },
+      {
+        "id": "process-scope",
+        "table": {
+          "rows": [
+            [
+              "Pre-Wash",
+              "Foam soak lifts loose grit",
+              "Prevents wash-induced scratches"
+            ],
+            [
+              "Decontamination",
+              "Iron remover plus clay bar",
+              "Glass-smooth, contaminant-free paint"
+            ],
+            [
+              "Polish",
+              "Dual-action machine polishing",
+              "Restored depth and gloss"
+            ],
+            [
+              "Protection",
+              "Sealant or ceramic topcoat",
+              "Months of hydrophobic defense"
+            ]
+          ],
+          "headers": [
+            "Stage",
+            "What Happens",
+            "Benefit"
+          ]
+        },
+        "bullets": [
+          "Foam pre-wash and two-bucket contact wash",
+          "Iron remover and clay bar decontamination",
+          "Machine polishing for gloss restoration",
+          "Trim, tire, and wheel dressing with UV protection"
+        ],
+        "eyebrow": "Scope of Work",
+        "heading": "What Our Exterior Detailing Service Includes",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Every appointment follows a proven multi-stage system. We start with a thorough wheel and tire soak, then pre-treat the body with a foam pre-wash to lift grit before a mitt ever touches the paint. Decontamination follows with iron remover and clay bar treatment, leaving glass-smooth panels ready for inspection under professional lighting.",
+          "From there, we machine-polish to restore gloss and reduce light swirls, then dress tires and trim with UV-resistant products and finish glass streak-free. Optional paint sealants or ceramic coatings add months of hydrophobic protection. Because we are fully mobile, all of this happens in your driveway with our own water and power."
+        ]
+      },
+      {
+        "id": "outcomes",
+        "stats": [
+          {
+            "label": "Gloss improvement on neglected paint",
+            "value": "Up to 90%"
+          },
+          {
+            "label": "Hydrophobic protection with sealant",
+            "value": "6+ months"
+          }
+        ],
+        "eyebrow": "Measurable Results",
+        "heading": "The Finish You Can See and Feel",
+        "layoutHint": "metrics-band",
+        "paragraphs": [
+          "The difference after professional exterior detailing is immediately visible: deeper reflections, darker metallic flake, and water beading off the surface instead of sheeting in streaks. Clients routinely report easier maintenance washes, since protected, decontaminated paint sheds dirt and grime far more effectively than neglected surfaces.",
+          "Beyond appearance, the results are protective. Removing embedded contaminants before they etch the clear coat preserves your vehicle's resale value and delays costly repainting. For fleet clients across Clifton, Kearny, and Bloomfield, consistent exterior detailing keeps company vehicles presenting professionally and protects body panels from accelerated wear."
+        ]
+      },
+      {
+        "id": "decision",
+        "bullets": [
+          "Fully mobile service with our own water and power",
+          "Professional-grade, paint-safe products only",
+          "Serving ten verified Northern New Jersey communities",
+          "Free, transparent quotes with no upsell pressure"
+        ],
+        "eyebrow": "Choosing a Detailer",
+        "heading": "What Sets Daniell's Auto Care Apart",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "Not all exterior detailing is equal. The difference comes down to products, process, and accountability. We use pH-balanced chemistry, dedicated wash media for each panel type, and paint-safe techniques verified against manufacturer standards, so delicate finishes, ceramic-coated vehicles, and daily drivers all get appropriate care.",
+          "We also make professional detailing convenient. Our mobile units cover Basking Ridge, Belleville, Bernardsville, Bloomfield, Chatham, Clifton, Englewood Cliffs, Florham Park, Franklin Lakes, and Kearny on a schedule that fits you. Transparent quotes, clear scope, and dedicated client communication mean you always know exactly what your vehicle is receiving."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Basking Ridge, NJ",
+      "Belleville, NJ",
+      "Bernardsville, NJ",
+      "Bloomfield, NJ",
+      "Chatham, NJ",
+      "Clifton, NJ",
+      "Englewood Cliffs, NJ",
+      "Florham Park, NJ",
+      "Franklin Lakes, NJ",
+      "Kearny, NJ"
+    ],
+    "featuredImageUrl": "/assets/cpt/services-exterior-detailing.webp",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2,
+    "relatedLinks": [
+      {
+        "label": "Exterior Detailing in Basking Ridge",
+        "href": "/local-services/exterior-detailing-basking-ridge",
+        "kind": "local_service"
+      },
+      {
+        "label": "Exterior Detailing in Belleville",
+        "href": "/local-services/exterior-detailing-belleville",
+        "kind": "local_service"
+      },
+      {
+        "label": "Exterior Detailing in Bernardsville",
+        "href": "/local-services/exterior-detailing-bernardsville",
+        "kind": "local_service"
+      },
+      {
+        "label": "Exterior Detailing in Bloomfield",
+        "href": "/local-services/exterior-detailing-bloomfield",
+        "kind": "local_service"
+      },
+      {
+        "label": "Exterior Detailing in Chatham",
+        "href": "/local-services/exterior-detailing-chatham",
+        "kind": "local_service"
+      },
+      {
+        "label": "Exterior Detailing in Clifton",
+        "href": "/local-services/exterior-detailing-clifton",
+        "kind": "local_service"
+      }
+    ]
+  },
+  "featuredImageUrl": "/assets/cpt/services-exterior-detailing.webp",
+  "seoMetadata": {
+    "h1": "Exterior Detailing",
+    "firstH2": "Explore Exterior Detailing",
+    "schemas": [
+      {
+        "url": "https://wlr-daniell-s-auto-care-bedb38eb.vercel.app/services/exterior-detailing",
+        "name": "Exterior Detailing",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Daniell's Auto Care",
+          "@type": "LocalBusiness",
+          "telephone": "+19739167868"
+        },
+        "description": "Discover exterior detailing with Daniell's Auto Care. Featuring verified standards and dedicated client care in Basking Ridge. Contact us now.",
+        "serviceType": "exterior detailing"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How long does exterior detailing take?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most exterior detailing appointments take between two and four hours depending on vehicle size and paint condition. Vehicles with heavy contamination or added polishing and protection may take longer, and we confirm timing when you request your quote.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you need my water and electricity?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "No. Our mobile detailing units carry their own water and power, so we can service your vehicle at your home or workplace anywhere in our Northern New Jersey service areas.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What is the difference between exterior detailing and a car wash?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "A car wash removes loose dirt. Exterior detailing chemically and mechanically removes bonded contaminants, polishes the paint to restore gloss, and applies protective layers that keep the finish looking better for months.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How often should I schedule exterior detailing?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most vehicles benefit from exterior detailing two to four times per year. In New Jersey, a spring service to remove winter salt residue and a fall service before the cold season are the most valuable appointments.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-daniell-s-auto-care-bedb38eb.vercel.app",
+        "name": "Daniell's Auto Care",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "telephone": "+19739167868",
+        "description": "Discover exterior detailing with Daniell's Auto Care. Featuring verified standards and dedicated client care in Basking Ridge. Contact us now."
+      }
+    ],
+    "metaTitle": "Exterior Detailing by Daniell's Auto Care - Center |...",
+    "keywordDensity": 3.45,
+    "primaryKeyword": "exterior detailing",
+    "metaDescription": "Discover exterior detailing with Daniell's Auto Care. Featuring verified standards and dedicated client care in Basking Ridge. Contact us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-10T00:20:52.086Z"
+}
